@@ -17,18 +17,20 @@
     </header>
     <article class="policy-body">
       <h1>Privacy Policy</h1>
-      <p class="policy-updated">Last updated <time datetime="2026-11-26">November 26, 2026</time></p>
+      <p class="policy-updated">Last updated <time datetime="2026-12-01">December 1, 2026</time></p>
       <section>
         <h2>Page data</h2>
         <p>When you click the extension icon, Meta Tag Analyzer checks the URL and document type of the selected tab. When you scan or refresh, it reads the document title, meta description, canonical URL, meta robots directives, and Open Graph values. From version 0.1.5, a scan also reads headings, image URLs and ALT text, links, Twitter Card values, hreflang, and structured data. The report includes the source URL, base URL, and time of the scan.</p>
         <p>From version 0.1.6, a scan reads the page's declared language and processes rendered page text on your device to count words. The text used for counting is temporary. The report retains the count, how it was calculated, and whether it covers only part of the page.</p>
         <p>Version 0.1.6 also added an inventory of stylesheet, script, icon, and web app manifest declarations found in the page. It records counts and selected attributes. Listed HTTP or HTTPS resource addresses contain only the origin and path. Addresses with different query strings can affect the counts and are used temporarily while the inventory is calculated.</p>
+        <p>From version 0.1.8, a scan also reads every meta tag in the document head with its name or property and value, the pixel size of images as loaded and as displayed, the file size of images when the browser exposes it, and the rel values of links. It also reads the page's own load timing from the browser (time to first byte, first and largest contentful paint, layout shift, interaction delay from clicks or key presses made before the scan, request count and transferred bytes). These values are measured on your device and added to the report.</p>
         <p>URLs and metadata may contain personal or sensitive information. For example, the report flags a username or password embedded in a canonical URL and retains that value in the report and any copy you download.</p>
       </section>
       <section>
         <h2>Local storage and downloads</h2>
         <p>The extension processes page data on your device. Chrome session storage holds the selected source and current report until the workspace closes or the browser session ends. Clear report removes the current snapshot. Download JSON and Download text save a copy through Chrome. You control any later sharing of those files and can delete them from the download location.</p>
         <p>From version 0.1.6, the selected audit mode stays in the workspace's memory. The extension uses it to tailor recommendations on your device and includes the mode and its evaluation in reports you download.</p>
+        <p>From version 0.1.8, the report opens in Chrome's side panel or in a full tab. Chrome's local extension storage keeps which of the two the icon opens and the chosen color theme. Copy buttons place the selected values on your clipboard only when you click them. Download CSV and Download Markdown save further copies of the report through Chrome, and Print or save as PDF uses Chrome's print dialog.</p>
         <p>The extension stores your language preference in Chrome's local extension storage for future sessions. The workspace and its bundled Quick start guide use that setting. You can change it in either language menu.</p>
       </section>
       <section>
@@ -36,6 +38,20 @@
         <p>When you choose Check HTTP header, the extension requests the source page again to read its HTTP status and X-Robots-Tag header. The request uses your Chrome session for that site, so it can include the site's cookies. The result and time of the check are added to the report.</p>
         <p>When you choose to check links or load social preview images, the browser requests the relevant URLs from the report. For other sites, Chrome asks you for access to the sites involved. Link and image requests omit cookies and authentication credentials and stop at redirects. Link results are added to the report. Preview image bytes stay in workspace memory and are excluded from downloaded reports.</p>
         <p>Each destination site receives the requested URL, including any query string, your IP address, and ordinary request metadata. The publisher operates no server for these checks and receives no report data from them. If you follow a link in the report, open a site file, or use Google's Rich Results Test, Chrome opens the destination as an ordinary tab governed by that site's policy.</p>
+      </section>
+      <section>
+        <h2>Optional checks added in version 0.1.8</h2>
+        <p>Each check below runs only when you press its button, and its result is added to the report.</p>
+        <ul>
+          <li><strong>Check HTTP header</strong> now also keeps the response headers that the browser exposes, up to 80. Browsers never expose cookies set by the response.</li>
+          <li><strong>Check redirects</strong> requests the page address, the same address with the other protocol, with or without www, and the declared canonical URL. The requests come from the extension, without cookies. Chrome asks you to allow the optional webRequest permission and access to those sites. The extension uses webRequest only to observe the redirect steps of its own requests while the check runs, and stops listening when it ends. It does not observe your browsing.</li>
+          <li><strong>Check robots.txt rules</strong> requests the site's robots.txt and llms.txt without cookies and applies the rules to the current address. The report keeps the matching rules, the sitemaps listed in robots.txt, and whether llms.txt exists.</li>
+          <li><strong>Check return links</strong> requests up to 20 alternate language versions listed with hreflang, without cookies, and reads them until the end of their head section. Pages on the same site are requested from the source tab. Other sites are requested only after you allow access. The report keeps each page's status and whether it links back.</li>
+          <li><strong>Compare with source HTML</strong> requests the current address again from the source tab without cookies and reads a copy of the HTML without running its scripts. The report keeps the title, description, canonical URL, robots value, up to five H1 headings, Open Graph title, description and image, and several counts.</li>
+          <li><strong>Highlight on the page</strong> adds temporary outlines to headings, links or images in the open page. They disappear when you choose Remove highlight or reload the page. Nothing is sent anywhere.</li>
+        </ul>
+        <p>The link check never requests addresses that look like sign-out, unsubscribe, delete or similar actions. Destination sites receive the requested URL, your IP address and ordinary request metadata, as with the earlier checks. The publisher operates no server for these checks.</p>
+        <p>Links to PageSpeed Insights, Wayback Machine and Security Headers open those services in a new tab with the current page address in the link. Those services receive that address under their own policies.</p>
       </section>
       <section>
         <h2>Welcome guide</h2>
