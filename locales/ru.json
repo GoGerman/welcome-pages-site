@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Где нажать «Сканировать страницу»",
   "meta.visual.showIcon": "Где значок",
   "meta.visual.chromePhoto": "Скриншот панели Chrome",
-  "meta.visual.workspacePhoto": "Скриншот рабочей вкладки"
+  "meta.visual.workspacePhoto": "Скриншот рабочей вкладки",
+  "meta.v2.panelSteps": "Нажмите «{product}» на панели Chrome. В открывшейся боковой панели нажмите {scanPage}.",
+  "meta.v2.windowPhoto": "Окно Chrome с открытой боковой панелью"
 }

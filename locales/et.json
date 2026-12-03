@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Leia nupp „Skanni lehte”",
   "meta.visual.showIcon": "Leia ikoon",
   "meta.visual.chromePhoto": "Chrome’i tööriistariba ekraanipilt",
-  "meta.visual.workspacePhoto": "Tööala ekraanipilt"
+  "meta.visual.workspacePhoto": "Tööala ekraanipilt",
+  "meta.v2.panelSteps": "Klõpsa Chrome’i tööriistaribal laiendust {product}. Klõpsa avanenud küljepaneelil {scanPage}.",
+  "meta.v2.windowPhoto": "Chrome’i aken avatud küljepaneeliga"
 }

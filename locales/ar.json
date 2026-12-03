@@ -126,5 +126,7 @@
   "meta.visual.showScan": "اعثر على زر «افحص الصفحة»",
   "meta.visual.showIcon": "اعثر على الأيقونة",
   "meta.visual.chromePhoto": "لقطة شاشة لشريط أدوات Chrome",
-  "meta.visual.workspacePhoto": "لقطة شاشة لمساحة العمل"
+  "meta.visual.workspacePhoto": "لقطة شاشة لمساحة العمل",
+  "meta.v2.panelSteps": "انقر على {product} في شريط أدوات Chrome. في اللوحة الجانبية التي تظهر، انقر على {scanPage}.",
+  "meta.v2.windowPhoto": "نافذة Chrome واللوحة الجانبية مفتوحة"
 }

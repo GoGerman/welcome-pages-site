@@ -126,5 +126,7 @@
   "meta.visual.showScan": "“ಪುಟವನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ” ಬಟನ್ ಹುಡುಕಿ",
   "meta.visual.showIcon": "ಐಕಾನ್ ಹುಡುಕಿ",
   "meta.visual.chromePhoto": "Chrome ಟೂಲ್‌ಬಾರ್‌ನ ಸ್ಕ್ರೀನ್‌ಶಾಟ್",
-  "meta.visual.workspacePhoto": "ಕಾರ್ಯಸ್ಥಳದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್"
+  "meta.visual.workspacePhoto": "ಕಾರ್ಯಸ್ಥಳದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್",
+  "meta.v2.panelSteps": "Chrome ಪರಿಕರಪಟ್ಟಿಯಲ್ಲಿ {product} ಕ್ಲಿಕ್ ಮಾಡಿ. ತೆರೆಯುವ ಸೈಡ್ ಪ್ಯಾನೆಲ್‌ನಲ್ಲಿ {scanPage} ಕ್ಲಿಕ್ ಮಾಡಿ.",
+  "meta.v2.windowPhoto": "ಸೈಡ್ ಪ್ಯಾನೆಲ್ ತೆರೆದಿರುವ Chrome ವಿಂಡೋ"
 }

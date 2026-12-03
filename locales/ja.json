@@ -126,5 +126,7 @@
   "meta.visual.showScan": "「ページをスキャン」ボタンを見つける",
   "meta.visual.showIcon": "アイコンを見つける",
   "meta.visual.chromePhoto": "Chromeツールバーのスクリーンショット",
-  "meta.visual.workspacePhoto": "作業画面のスクリーンショット"
+  "meta.visual.workspacePhoto": "作業画面のスクリーンショット",
+  "meta.v2.panelSteps": "Chromeのツールバーで{product}をクリックします。開いたサイドパネルで{scanPage}をクリックします。",
+  "meta.v2.windowPhoto": "サイドパネルを開いたChromeウィンドウ"
 }

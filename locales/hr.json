@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Pronađi „Skeniraj stranicu”",
   "meta.visual.showIcon": "Pronađi ikonu",
   "meta.visual.chromePhoto": "Snimka zaslona Chromeove alatne trake",
-  "meta.visual.workspacePhoto": "Snimka zaslona radnog prostora"
+  "meta.visual.workspacePhoto": "Snimka zaslona radnog prostora",
+  "meta.v2.panelSteps": "Kliknite {product} na Chromeovoj alatnoj traci. Na bočnoj ploči koja se otvori kliknite {scanPage}.",
+  "meta.v2.windowPhoto": "Prozor Chromea s otvorenom bočnom pločom"
 }

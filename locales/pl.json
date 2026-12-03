@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Znajdź „Przeskanuj stronę”",
   "meta.visual.showIcon": "Znajdź ikonę",
   "meta.visual.chromePhoto": "Zrzut ekranu paska narzędzi Chrome",
-  "meta.visual.workspacePhoto": "Zrzut ekranu karty roboczej"
+  "meta.visual.workspacePhoto": "Zrzut ekranu karty roboczej",
+  "meta.v2.panelSteps": "Kliknij {product} na pasku Chrome. W otwartym panelu bocznym kliknij {scanPage}.",
+  "meta.v2.windowPhoto": "Okno Chrome z otwartym panelem bocznym"
 }

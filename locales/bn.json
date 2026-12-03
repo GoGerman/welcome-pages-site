@@ -126,5 +126,7 @@
   "meta.visual.showScan": "“পৃষ্ঠা স্ক্যান করুন” বোতামটি খুঁজুন",
   "meta.visual.showIcon": "আইকনটি খুঁজুন",
   "meta.visual.chromePhoto": "Chrome টুলবারের স্ক্রিনশট",
-  "meta.visual.workspacePhoto": "কাজের পৃষ্ঠার স্ক্রিনশট"
+  "meta.visual.workspacePhoto": "কাজের পৃষ্ঠার স্ক্রিনশট",
+  "meta.v2.panelSteps": "Chrome টুলবারে {product}-এ ক্লিক করুন। খোলা সাইড প্যানেলে {scanPage}-এ ক্লিক করুন।",
+  "meta.v2.windowPhoto": "সাইড প্যানেল খোলা Chrome উইন্ডো"
 }

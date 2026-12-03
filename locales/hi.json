@@ -126,5 +126,7 @@
   "meta.visual.showScan": "“पेज स्कैन करें” बटन ढूँढें",
   "meta.visual.showIcon": "आइकन ढूँढें",
   "meta.visual.chromePhoto": "Chrome टूलबार का स्क्रीनशॉट",
-  "meta.visual.workspacePhoto": "कार्यक्षेत्र का स्क्रीनशॉट"
+  "meta.visual.workspacePhoto": "कार्यक्षेत्र का स्क्रीनशॉट",
+  "meta.v2.panelSteps": "Chrome के टूलबार पर {product} पर क्लिक करें। खुले साइड पैनल में {scanPage} पर क्लिक करें।",
+  "meta.v2.windowPhoto": "खुले साइड पैनल वाली Chrome विंडो"
 }

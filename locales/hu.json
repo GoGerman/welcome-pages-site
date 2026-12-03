@@ -126,5 +126,7 @@
   "meta.visual.showScan": "A(z) „Oldal vizsgálata” gomb megkeresése",
   "meta.visual.showIcon": "Az ikon megkeresése",
   "meta.visual.chromePhoto": "Képernyőkép a Chrome eszköztáráról",
-  "meta.visual.workspacePhoto": "Képernyőkép a munkaterületről"
+  "meta.visual.workspacePhoto": "Képernyőkép a munkaterületről",
+  "meta.v2.panelSteps": "Kattints a(z) {product} ikonra a Chrome eszköztárán. A megnyíló oldalsó panelen kattints erre: {scanPage}.",
+  "meta.v2.windowPhoto": "Chrome-ablak megnyitott oldalsó panellel"
 }

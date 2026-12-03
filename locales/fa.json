@@ -126,5 +126,7 @@
   "meta.visual.showScan": "دکمهٔ «پویش صفحه» را پیدا کنید",
   "meta.visual.showIcon": "نماد را پیدا کنید",
   "meta.visual.chromePhoto": "تصویر صفحه از نوار ابزار Chrome",
-  "meta.visual.workspacePhoto": "تصویر صفحه از زبانهٔ کار"
+  "meta.visual.workspacePhoto": "تصویر صفحه از زبانهٔ کار",
+  "meta.v2.panelSteps": "روی {product} در نوار ابزار Chrome کلیک کنید. در پانل کناری که باز می‌شود، روی {scanPage} کلیک کنید.",
+  "meta.v2.windowPhoto": "پنجرهٔ Chrome با پانل کناری باز"
 }

@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Finn «Skann siden»",
   "meta.visual.showIcon": "Finn ikonet",
   "meta.visual.chromePhoto": "Skjermbilde av verktøylinjen i Chrome",
-  "meta.visual.workspacePhoto": "Skjermbilde av arbeidsområdet"
+  "meta.visual.workspacePhoto": "Skjermbilde av arbeidsområdet",
+  "meta.v2.panelSteps": "Klikk på {product} i Chrome-verktøylinjen. Klikk på «{scanPage}» i sidepanelet som åpnes.",
+  "meta.v2.windowPhoto": "Chrome-vindu med sidepanelet åpent"
 }

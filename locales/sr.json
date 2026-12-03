@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Пронађи „Скенирај страницу“",
   "meta.visual.showIcon": "Пронађи икону",
   "meta.visual.chromePhoto": "Снимак траке са алаткама у Chrome-у",
-  "meta.visual.workspacePhoto": "Снимак радног простора"
+  "meta.visual.workspacePhoto": "Снимак радног простора",
+  "meta.v2.panelSteps": "Кликните на {product} на Chrome траци са алаткама. На бочној табли која се отвори кликните на {scanPage}.",
+  "meta.v2.windowPhoto": "Chrome прозор са отвореном бочном таблом"
 }

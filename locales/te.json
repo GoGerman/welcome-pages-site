@@ -126,5 +126,7 @@
   "meta.visual.showScan": "“పేజీని స్కాన్ చేయండి” బటన్‌ను కనుగొనండి",
   "meta.visual.showIcon": "చిహ్నాన్ని కనుగొనండి",
   "meta.visual.chromePhoto": "Chrome టూల్‌బార్ స్క్రీన్‌షాట్",
-  "meta.visual.workspacePhoto": "పని ప్రదేశం స్క్రీన్‌షాట్"
+  "meta.visual.workspacePhoto": "పని ప్రదేశం స్క్రీన్‌షాట్",
+  "meta.v2.panelSteps": "Chrome సాధనపట్టీలో {product} క్లిక్ చేయండి. తెరుచుకునే సైడ్ ప్యానెల్‌లో {scanPage} క్లిక్ చేయండి.",
+  "meta.v2.windowPhoto": "సైడ్ ప్యానెల్ తెరిచి ఉన్న Chrome విండో"
 }

@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Etsi ”Analysoi sivu”",
   "meta.visual.showIcon": "Etsi kuvake",
   "meta.visual.chromePhoto": "Kuvakaappaus Chromen työkalupalkista",
-  "meta.visual.workspacePhoto": "Kuvakaappaus työtilasta"
+  "meta.visual.workspacePhoto": "Kuvakaappaus työtilasta",
+  "meta.v2.panelSteps": "Napsauta Chromen työkalupalkissa laajennusta {product}. Napsauta avautuvassa sivupaneelissa ”{scanPage}”.",
+  "meta.v2.windowPhoto": "Chrome-ikkuna, jossa sivupaneeli on auki"
 }

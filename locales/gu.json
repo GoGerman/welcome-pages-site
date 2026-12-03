@@ -126,5 +126,7 @@
   "meta.visual.showScan": "“પાનું સ્કૅન કરો” બટન શોધો",
   "meta.visual.showIcon": "આઇકન શોધો",
   "meta.visual.chromePhoto": "Chrome ટૂલબારનો સ્ક્રીનશૉટ",
-  "meta.visual.workspacePhoto": "કાર્યસ્થળનો સ્ક્રીનશૉટ"
+  "meta.visual.workspacePhoto": "કાર્યસ્થળનો સ્ક્રીનશૉટ",
+  "meta.v2.panelSteps": "Chrome ટૂલબારમાં {product} પર ક્લિક કરો. ખૂલતી સાઇડ પૅનલમાં {scanPage} ક્લિક કરો.",
+  "meta.v2.windowPhoto": "ખુલ્લી સાઇડ પૅનલ સાથે Chrome વિન્ડો"
 }

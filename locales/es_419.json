@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Encontrar «Analizar página»",
   "meta.visual.showIcon": "Encontrar el ícono",
   "meta.visual.chromePhoto": "Captura de la barra de herramientas de Chrome",
-  "meta.visual.workspacePhoto": "Captura del espacio de trabajo"
+  "meta.visual.workspacePhoto": "Captura del espacio de trabajo",
+  "meta.v2.panelSteps": "Haz clic en {product} en la barra de herramientas de Chrome. En el panel lateral que se abre, haz clic en «{scanPage}».",
+  "meta.v2.windowPhoto": "Ventana de Chrome con el panel lateral abierto"
 }

@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Găsește butonul „Scanează pagina”",
   "meta.visual.showIcon": "Găsește pictograma",
   "meta.visual.chromePhoto": "Captură de ecran a barei de instrumente din Chrome",
-  "meta.visual.workspacePhoto": "Captură de ecran a spațiului de lucru"
+  "meta.visual.workspacePhoto": "Captură de ecran a spațiului de lucru",
+  "meta.v2.panelSteps": "Apasă {product} în bara de instrumente Chrome. În panoul lateral care se deschide, apasă {scanPage}.",
+  "meta.v2.windowPhoto": "Fereastră Chrome cu panoul lateral deschis"
 }

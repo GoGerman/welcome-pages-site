@@ -126,5 +126,7 @@
   "meta.visual.showScan": "מציאת הכפתור „סריקת הדף”",
   "meta.visual.showIcon": "מציאת הסמל",
   "meta.visual.chromePhoto": "צילום מסך של סרגל הכלים של Chrome",
-  "meta.visual.workspacePhoto": "צילום מסך של סביבת העבודה"
+  "meta.visual.workspacePhoto": "צילום מסך של סביבת העבודה",
+  "meta.v2.panelSteps": "לחצו על {product} בסרגל של Chrome. בחלונית הצד שנפתחה, לחצו על {scanPage}.",
+  "meta.v2.windowPhoto": "חלון Chrome עם חלונית הצד פתוחה"
 }

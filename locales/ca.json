@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Troba «Analitza la pàgina»",
   "meta.visual.showIcon": "Troba la icona",
   "meta.visual.chromePhoto": "Captura de la barra d’eines de Chrome",
-  "meta.visual.workspacePhoto": "Captura de l’espai de treball"
+  "meta.visual.workspacePhoto": "Captura de l’espai de treball",
+  "meta.v2.panelSteps": "Fes clic a {product} a la barra d’eines de Chrome. Al tauler lateral que s’obre, fes clic a «{scanPage}».",
+  "meta.v2.windowPhoto": "Finestra de Chrome amb el tauler lateral obert"
 }

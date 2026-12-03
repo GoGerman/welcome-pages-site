@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Tìm nút “Quét trang”",
   "meta.visual.showIcon": "Tìm biểu tượng",
   "meta.visual.chromePhoto": "Ảnh chụp thanh công cụ Chrome",
-  "meta.visual.workspacePhoto": "Ảnh chụp không gian làm việc"
+  "meta.visual.workspacePhoto": "Ảnh chụp không gian làm việc",
+  "meta.v2.panelSteps": "Nhấp vào {product} trên thanh công cụ Chrome. Trong bảng điều khiển bên vừa mở, nhấp vào {scanPage}.",
+  "meta.v2.windowPhoto": "Cửa sổ Chrome đang mở bảng điều khiển bên"
 }

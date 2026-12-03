@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Rasti „Nuskaityti puslapį“",
   "meta.visual.showIcon": "Rasti piktogramą",
   "meta.visual.chromePhoto": "„Chrome“ įrankių juostos ekrano vaizdas",
-  "meta.visual.workspacePhoto": "Darbo srities ekrano vaizdas"
+  "meta.visual.workspacePhoto": "Darbo srities ekrano vaizdas",
+  "meta.v2.panelSteps": "Spustelėkite {product} „Chrome“ įrankių juostoje. Atsivėrusiame šoniniame skydelyje spustelėkite {scanPage}.",
+  "meta.v2.windowPhoto": "„Chrome“ langas su atvertu šoniniu skydeliu"
 }

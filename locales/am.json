@@ -126,5 +126,7 @@
   "meta.visual.showScan": "“ገጹን ይመርምሩ” የሚለውን አዝራር ያግኙ",
   "meta.visual.showIcon": "አዶውን ያግኙ",
   "meta.visual.chromePhoto": "የChrome መሣሪያ አሞሌ የማያ ገጽ ምስል",
-  "meta.visual.workspacePhoto": "የሥራ ቦታው የማያ ገጽ ምስል"
+  "meta.visual.workspacePhoto": "የሥራ ቦታው የማያ ገጽ ምስል",
+  "meta.v2.panelSteps": "በChrome መሣሪያ አሞሌ {product} ይጫኑ። በሚከፈተው የጎን ፓነል {scanPage} ይጫኑ።",
+  "meta.v2.windowPhoto": "የጎን ፓነል የተከፈተበት የChrome መስኮት"
 }

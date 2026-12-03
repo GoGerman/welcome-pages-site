@@ -154,17 +154,29 @@ body.meta-quick-start {
 .meta-visual-guide :is([data-shot="pin"], [data-shot="menu"]) .mark-one { display: block; inset: 3% 4% 84% 87%; }
 .meta-visual-guide [data-shot="pin"] .mark-two { display: block; inset: 64.8% 25.5% 25.5% 67.6%; }
 .meta-visual-guide [data-shot="menu"] .mark-two { display: block; inset: 64% 44% 25% 8.8%; }
-.meta-visual-guide [data-shot="pinned"] .mark-one {
-  display: block;
-  left: 87.5%;
-  top: 46.1%;
-  inline-size: 5.8%;
-  aspect-ratio: 1;
-  translate: -50% -50%;
+/* Window picture (820×540 artboard): the arrow points to the toolbar icon, mark 2 frames Scan page. */
+.meta-visual-guide .guide-photo[data-shot="window"] { max-inline-size: 740px; }
+.meta-visual-guide .guide-photo[data-shot="window"] figcaption { display: block; }
+.meta-visual-guide [data-shot="window"] .mark-two { display: block; inset: 43.8% 14.15% 48.06% 56.1%; border-radius: 8px; }
+/* With the icon pinned the window already shows Scan page; Russian has its own window picture. */
+.meta-visual-guide[data-mode="usage"][data-step="icon"] [data-meta-step],
+html[lang="ru"] .meta-visual-guide[data-mode="usage"] .illustration-note.meta-for-icon { display: none; }
+.meta-visual-guide .guide-pointer { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; pointer-events: none; }
+.meta-visual-guide .guide-pointer :is(.pointer-line, .pointer-ring) {
+  fill: none;
+  stroke: var(--guide-ring);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 1.5px #fff);
 }
-.meta-visual-guide [data-shot="scan"][data-photo-language="ru"] .mark-one { display: block; inset: 47% 68% 13% .8%; }
-.meta-visual-guide [data-shot="scan"][data-photo-language="en"] .mark-one { display: block; inset: 55% 73.7% 7% 1.7%; }
-.meta-visual-guide :is([data-shot="pinned"], [data-shot="scan"]) .guide-mark b { display: none; }
+.meta-visual-guide .guide-pointer .pointer-badge { fill: var(--guide-ring); }
+.meta-visual-guide .guide-pointer .pointer-number {
+  fill: #fff;
+  font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
 
 .meta-visual-guide .guide-actions {
   display: flex;

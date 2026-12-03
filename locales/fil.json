@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Hanapin ang “I-scan ang pahina”",
   "meta.visual.showIcon": "Hanapin ang ikono",
   "meta.visual.chromePhoto": "Screenshot ng toolbar ng Chrome",
-  "meta.visual.workspacePhoto": "Screenshot ng workspace"
+  "meta.visual.workspacePhoto": "Screenshot ng workspace",
+  "meta.v2.panelSteps": "I-click ang {product} sa toolbar ng Chrome. Sa side panel na bubukas, i-click ang {scanPage}.",
+  "meta.v2.windowPhoto": "Window ng Chrome na nakabukas ang side panel"
 }

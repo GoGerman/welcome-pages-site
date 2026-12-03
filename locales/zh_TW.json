@@ -126,5 +126,7 @@
   "meta.visual.showScan": "找到「掃描頁面」按鈕",
   "meta.visual.showIcon": "找到圖示",
   "meta.visual.chromePhoto": "Chrome 工具列螢幕截圖",
-  "meta.visual.workspacePhoto": "工作區螢幕截圖"
+  "meta.visual.workspacePhoto": "工作區螢幕截圖",
+  "meta.v2.panelSteps": "按一下 Chrome 工具列上的 {product}。在開啟的側邊面板中，按一下「{scanPage}」。",
+  "meta.v2.windowPhoto": "已開啟側邊面板的 Chrome 視窗"
 }

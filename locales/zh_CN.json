@@ -126,5 +126,7 @@
   "meta.visual.showScan": "找到“扫描页面”按钮",
   "meta.visual.showIcon": "找到图标",
   "meta.visual.chromePhoto": "Chrome 工具栏截图",
-  "meta.visual.workspacePhoto": "工作区截图"
+  "meta.visual.workspacePhoto": "工作区截图",
+  "meta.v2.panelSteps": "点击 Chrome 工具栏上的 {product}。在打开的侧边栏中，点击“{scanPage}”。",
+  "meta.v2.windowPhoto": "打开侧边栏的 Chrome 窗口"
 }

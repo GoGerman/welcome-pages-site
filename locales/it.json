@@ -126,5 +126,7 @@
   "meta.visual.showScan": "Trova «Analizza pagina»",
   "meta.visual.showIcon": "Trova l’icona",
   "meta.visual.chromePhoto": "Screenshot della barra degli strumenti di Chrome",
-  "meta.visual.workspacePhoto": "Screenshot dell’area di lavoro"
+  "meta.visual.workspacePhoto": "Screenshot dell’area di lavoro",
+  "meta.v2.panelSteps": "Fai clic su {product} nella barra degli strumenti di Chrome. Nel pannello laterale che si apre, fai clic su «{scanPage}».",
+  "meta.v2.windowPhoto": "Finestra di Chrome con il pannello laterale aperto"
 }
