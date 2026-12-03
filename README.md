@@ -4,7 +4,7 @@
 
 | Путь | Расширение |
 | --- | --- |
-| `/meta/` | Meta Tag Analyzer |
+| `/meta/` | Meta Description Checker |
 | `/etsy/` | Etsy Scraper |
 | `/apa/` | APA Website Citation Generator |
 | `/pdf/` | Remove Blank Pages from PDF |
