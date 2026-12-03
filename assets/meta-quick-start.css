@@ -153,13 +153,17 @@ body.meta-quick-start {
 
 .meta-visual-guide :is([data-shot="pin"], [data-shot="menu"]) .mark-one { display: block; inset: 3% 4% 84% 87%; }
 .meta-visual-guide [data-shot="pin"] .mark-two { display: block; inset: 64.8% 25.5% 25.5% 67.6%; }
-.meta-visual-guide [data-shot="menu"] .mark-two { display: block; inset: 64% 44% 25% 8.8%; }
+/* In the Extensions menu the pin stands right after the product name: its badge goes to the other side of the frame,
+   towards the free space before the ⋮ button, so it never covers the last letter of the name. */
+.meta-visual-guide [data-shot="pin"] .mark-two b { inset: auto auto 0 calc(100% + 4px); }
+/* The row of the extension in the menu: the frame ends after the last letter of the product name (62.5% of the picture). */
+.meta-visual-guide [data-shot="menu"] .mark-two { display: block; inset: 64% 35.3% 25% 8.8%; }
 /* Window picture (820×540 artboard): the arrow points to the toolbar icon, mark 2 frames the verdict of the report. */
 .meta-visual-guide .guide-photo[data-shot="window"] { max-inline-size: 740px; }
 .meta-visual-guide .guide-photo[data-shot="window"] figcaption { display: block; }
 .meta-visual-guide [data-shot="window"] .mark-two { display: block; inset: 66.26% 3.36% 6.64% 57.51%; border-radius: 8px; }
-/* meta-window-ru.webp is still the earlier picture with the start screen: there mark 2 stays on its Scan page button. */
-.meta-visual-guide [data-shot="window"] [data-photo-language="ru"] .mark-two { inset: 43.8% 14.15% 48.06% 56.1%; }
+/* In meta-window-ru.webp the two buttons of the verdict take two rows, so the Russian verdict is taller and has a frame of its own. */
+.meta-visual-guide [data-shot="window"] [data-photo-language="ru"] .mark-two { inset: 63.03% 3.14% 6.19% 57.29%; }
 /* With the icon pinned the window picture already shows the side panel; Russian has its own window picture. */
 .meta-visual-guide[data-mode="usage"][data-step="icon"] [data-meta-step],
 html[lang="ru"] .meta-visual-guide[data-mode="usage"] .illustration-note.meta-for-icon { display: none; }
