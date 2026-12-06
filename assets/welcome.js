@@ -3,7 +3,7 @@ import {startLanguages} from './locale.js';
 const page = document.querySelector('[data-welcome]');
 const params = new URLSearchParams(location.search);
 const id = params.get('id');
-const routes = {meta: '/meta/', etsy: '/etsy/', apa: '/apa/', pdf: '/pdf/'};
+const routes = {meta: '/meta/', etsy: '/etsy/', apa: '/apa/', pdf: '/pdf/', bulk: '/bulk/'};
 const pairedGuide = page && /^[a-p]{32}$/.test(id ?? '') &&
   location.origin === 'https://welcomeplugin.com' && location.pathname === routes[document.body.dataset.project];
 

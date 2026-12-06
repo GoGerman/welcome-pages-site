@@ -6,7 +6,7 @@
 
 * { box-sizing: border-box; }
 
-:root:has(body:is([data-project="etsy"], [data-project="apa"])) { color-scheme: light; }
+:root:has(body:is([data-project="etsy"], [data-project="apa"], [data-project="bulk"])) { color-scheme: light; }
 
 body {
   --page: #08292c;
@@ -67,6 +67,20 @@ body[data-project="pdf"] {
   --cue: #d1c2fc;
   --marker: #6550b5;
   --confetti-colors: #f8efdc, #e2eddf, #ad91f1, #a9de99, #f3acbb;
+}
+
+body[data-project="bulk"] {
+  color-scheme: light;
+  --page: #eef6f3;
+  --wash: #c9e7dd;
+  --ink: #12322d;
+  --muted: #3c5d55;
+  --line: #a9c6bc;
+  --accent: #087768;
+  --tint: #d9ede6;
+  --cue: #087768;
+  --marker: #2753be;
+  --confetti-colors: #087768, #3aa789, #9aebd4, #2753be, #f2c14e;
 }
 
 .welcome { max-width: 1050px; margin-inline: auto; }

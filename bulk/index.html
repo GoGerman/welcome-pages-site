@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title data-i18n="bulk.title">Get started · Bulk File Downloader</title>
+  <link rel="icon" href="../assets/bulk.png" type="image/png">
+  <link rel="stylesheet" href="../assets/welcome.css">
+  <link rel="stylesheet" href="../assets/locale.css">
+  <script src="../assets/welcome.js" type="module"></script>
+  <script src="../assets/confetti.js" defer></script>
+</head>
+<body data-project="bulk">
+  <main class="welcome" data-welcome data-mode="pin">
+    <header class="product">
+      <img src="../assets/bulk.png" alt="" width="48" height="48">
+      <p data-i18n="bulk.name">Bulk File Downloader</p>
+      <div class="language-picker" data-language-picker hidden>
+        <span id="language-label" data-i18n="common.language.label">Language</span>
+        <select data-language-select aria-labelledby="language-label">
+          <option value="auto" data-i18n="common.language.auto">Browser default</option>
+        </select>
+      </div>
+    </header>
+    <p class="language-status" data-language-status data-i18n="common.language.fallback" role="status" hidden>Some of this guide is shown in English.</p>
+
+    <section id="pin" class="mode pin-mode" data-guide="pin" aria-labelledby="pin-title">
+      <span class="toolbar-cue" aria-hidden="true"></span>
+      <header class="guide-intro">
+        <h1 id="pin-title" tabindex="-1" data-i18n="common.pin.welcome">Welcome to <span data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</span></h1>
+        <p data-i18n="bulk.pin.summary">Find the files linked on a web page and download the ones you need in one batch.</p>
+        <a class="mode-switch" href="#usage" data-i18n="common.mode.showUsage">Already pinned? See how to use it.</a>
+      </header>
+      <ol class="pin-steps" role="list">
+        <li>
+          <div class="pin-step-copy">
+            <h2 data-i18n="common.pin.heading">Pin the extension</h2>
+            <p data-i18n="common.pin.instructions">Click <strong data-i18n-part="extensions" data-i18n="common.chrome.extensions">Extensions</strong> in the Chrome toolbar, then click the <strong data-i18n-part="pin" data-i18n="common.chrome.pin">pin</strong> beside <span data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</span>.</p>
+          </div>
+          <figure class="pin-photo pin-photo--menu">
+            <img src="../assets/bulk-pin.webp" width="688" height="508" alt="Chrome’s Extensions menu open, with the puzzle-piece button and the pin beside Bulk File Downloader." data-i18n-alt="bulk.pin.menuAlt">
+            <span class="pin-marker pin-marker--extensions" aria-hidden="true"></span>
+            <span class="pin-marker pin-marker--pin" aria-hidden="true"></span>
+          </figure>
+        </li>
+        <li>
+          <div class="pin-step-copy">
+            <h2 data-i18n="common.pin.openHeading">Open the extension</h2>
+            <p data-i18n="bulk.pin.open">Open a page with file links and click <strong data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</strong> on your Chrome toolbar.</p>
+          </div>
+          <figure class="pin-photo pin-photo--pinned">
+            <img src="../assets/bulk-pinned.webp" width="806" height="102" alt="The green Bulk File Downloader icon pinned beside Chrome’s Extensions button." data-i18n-alt="bulk.pin.pinnedAlt">
+            <span class="pin-marker pin-marker--icon" aria-hidden="true"></span>
+          </figure>
+        </li>
+      </ol>
+      <p class="illustration-note" data-illustration-note data-i18n="common.screenshot.illustration" hidden>These screenshots illustrate the English interface. Follow the written steps in your language.</p>
+      <p class="pin-caption" data-i18n="common.screenshot.chrome">Chrome screenshots</p>
+    </section>
+
+    <section id="usage" class="mode usage-mode" data-guide="usage" aria-labelledby="usage-title">
+      <h1 id="usage-title" tabindex="-1" data-i18n="bulk.usage.heading">Download the files from your first page</h1>
+      <a class="mode-switch" href="#pin" data-i18n="common.mode.showPin">Show how to pin it</a>
+      <p class="illustration-note" data-illustration-note data-i18n="common.screenshot.illustration" hidden>These screenshots illustrate the English interface. Follow the written steps in your language.</p>
+      <ol class="steps">
+        <li>
+          <div class="step-copy">
+            <h2 data-i18n="bulk.usage.step1.title">Open a page with file links</h2>
+            <p data-i18n="bulk.usage.step1.body">Go to the web page that lists the documents, for example a supplier library or a course reading list.</p>
+          </div>
+          <figure class="screenshot">
+            <img src="../assets/bulk-step-1.webp" width="900" height="470" alt="A web page with a long list of PDF, Word and Excel links." data-i18n-alt="bulk.usage.step1.imageAlt" loading="lazy">
+          </figure>
+        </li>
+        <li>
+          <div class="step-copy">
+            <h2 data-i18n="bulk.usage.step2.title">Click the extension</h2>
+            <p data-i18n="bulk.usage.step2.body">Click <strong data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</strong> on Chrome’s toolbar. It lists every file linked on that page.</p>
+          </div>
+          <figure class="screenshot">
+            <img src="../assets/bulk-step-2.webp" width="460" height="578" alt="The Bulk File Downloader window with the list of files found on the page." data-i18n-alt="bulk.usage.step2.imageAlt" loading="lazy">
+          </figure>
+        </li>
+        <li>
+          <div class="step-copy">
+            <h2 data-i18n="bulk.usage.step3.title">Choose the files</h2>
+            <p data-i18n="bulk.usage.step3.body">Pick a file type or search by name, then check the files you want.</p>
+          </div>
+          <figure class="screenshot">
+            <img src="../assets/bulk-step-3.webp" width="460" height="578" alt="The file type filter set to PDF and the matching files checked." data-i18n-alt="bulk.usage.step3.imageAlt" loading="lazy">
+          </figure>
+        </li>
+        <li>
+          <div class="step-copy">
+            <h2 data-i18n="bulk.usage.step4.title">Download them</h2>
+            <p data-i18n="bulk.usage.step4.body">Click <strong data-i18n-part="download" data-i18n="bulk.control.download">Download files</strong>, or <strong data-i18n-part="zip" data-i18n="bulk.control.zip">Save ZIP</strong> for one archive. A report tab shows what was saved and what failed.</p>
+          </div>
+          <figure class="screenshot">
+            <img src="../assets/bulk-step-4.webp" width="980" height="330" alt="The download report with saved, skipped and failed counts." data-i18n-alt="bulk.usage.step4.imageAlt" loading="lazy">
+          </figure>
+        </li>
+      </ol>
+    </section>
+    <footer class="guide-footer">
+      <a href="./privacy/" hreflang="en" data-i18n="common.privacy.policy">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
