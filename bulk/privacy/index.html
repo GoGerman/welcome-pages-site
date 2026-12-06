@@ -17,10 +17,11 @@
     </header>
     <article class="policy-body">
       <h1>Privacy Policy</h1>
-      <p class="policy-updated">Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
+      <p class="policy-updated">Last updated <time datetime="2026-12-06">December 6, 2026</time></p>
       <section>
         <h2>What the extension reads</h2>
         <p>When you click the Bulk File Downloader icon, the extension reads the links of the page in that tab: link addresses, link text and download attributes. It does this only after your click and only in that tab (Chrome's activeTab permission). It does not read form fields, passwords or the text of the page for any other purpose, and it does not run on pages you have not clicked it on.</p>
+        <p>If you press “Scan them too”, the extension also reads up to 40 pages of the same site that the current page links to, and lists the file links found on them. Before that, Chrome asks you to allow access to that site. The pages are requested from that site the way your browser requests them, including its cookies for that site, are read inside the extension and are not stored.</p>
       </section>
       <section>
         <h2>Downloads and the ZIP archive</h2>
@@ -29,7 +30,8 @@
       </section>
       <section>
         <h2>What is stored, and where</h2>
-        <p>The list of a batch and its report are kept in the report tab while it is open (session storage). For ZIP archives, the extension keeps a local index of hashed file addresses and Chrome download IDs, so it can skip files that are already in an archive. Nothing leaves your device.</p>
+        <p>The list of a batch and its report are kept in the report tab while it is open (session storage). For ZIP archives, the extension keeps a local index of hashed file addresses and Chrome download IDs, so it can skip files that are already in an archive.</p>
+        <p>The extension's local storage on your device keeps your choices (speed, name prefix, numbering, subfolder) and the list you collect with “Add to list”: file addresses, names and the pages they came from, until you clear the list or start its download. “Copy links” puts the addresses on your clipboard and “CSV” saves them as a file on your device, only when you press them. Nothing leaves your device.</p>
         <p>The extension has no account or sign-in, no analytics, no advertising and no remote code. It does not send your browsing data, the list of files or the files themselves to the developer or to anyone else.</p>
       </section>
       <section>
@@ -39,7 +41,7 @@
       </section>
       <section>
         <h2>Limited Use</h2>
-        <p>We handle information received through Chrome APIs in accordance with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy, including its Limited Use requirements</a>. Page links and file contents are used only to list, download and archive the files you choose, and stay on your device.</p>
+        <p>We handle information received through Chrome APIs in accordance with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy, including its Limited Use requirements</a>. Page links, linked pages of the same site and file contents are used only to list, download and archive the files you choose, and stay on your device.</p>
       </section>
       <section>
         <h2>Contact</h2>
