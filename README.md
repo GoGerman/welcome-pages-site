@@ -1,13 +1,10 @@
-# Welcome Page для четырёх расширений
+# Welcome Page для расширений Chrome
 
 Статические страницы для Timeweb Cloud App Platform. Главная страница сайта ведёт к каждой инструкции.
 
 | Путь | Расширение |
 | --- | --- |
 | `/meta/` | Meta Description Checker |
-| `/etsy/` | Etsy Scraper |
-| `/apa/` | APA Website Citation Generator |
-| `/pdf/` | Remove Blank Pages from PDF |
 | `/bulk/` | Bulk File Downloader |
 
 В мастере App Platform выберите ветку `main`, формат **HTML/CSS/JS** и корень репозитория. Главная страница — `index.html`. [Документация Timeweb Cloud](https://timeweb.cloud/docs/apps/deploying-frontend-apps/static-website)

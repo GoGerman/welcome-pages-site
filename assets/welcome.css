@@ -6,7 +6,7 @@
 
 * { box-sizing: border-box; }
 
-:root:has(body:is([data-project="etsy"], [data-project="apa"], [data-project="bulk"])) { color-scheme: light; }
+:root:has(body[data-project="bulk"]) { color-scheme: light; }
 
 body {
   --page: #08292c;
@@ -27,47 +27,8 @@ body {
   background: radial-gradient(ellipse 840px 460px at 50% 0%, var(--wash), transparent 86%), var(--page);
 }
 
-body[data-project="etsy"] {
-  color-scheme: light;
-  --page: #fcf0d7;
-  --wash: #f0c4a8;
-  --ink: #422324;
-  --muted: #64413a;
-  --line: #b99479;
-  --accent: #893622;
-  --tint: #f5dfc9;
-  --cue: #a8452a;
-  --marker: #2e58ca;
-  --headline-font: Georgia, serif;
-  --confetti-colors: #a8452a, #c58067, #2e58ca, #71dbe8, #d68b3d;
-}
 
-body[data-project="apa"] {
-  color-scheme: light;
-  --page: #f0f5eb;
-  --wash: #cde4d3;
-  --ink: #12392e;
-  --muted: #365f53;
-  --line: #acbfb0;
-  --accent: #0b6453;
-  --tint: #dce9dd;
-  --cue: #146d5d;
-  --marker: #168067;
-  --confetti-colors: #168067, #3aa789, #91c850, #b9e27d, #188b95;
-}
 
-body[data-project="pdf"] {
-  --page: #16332e;
-  --wash: #2d5141;
-  --ink: #f8efdc;
-  --muted: #dceadd;
-  --line: #526f5e;
-  --accent: #d1c2fc;
-  --tint: #30473f;
-  --cue: #d1c2fc;
-  --marker: #6550b5;
-  --confetti-colors: #f8efdc, #e2eddf, #ad91f1, #a9de99, #f3acbb;
-}
 
 body[data-project="bulk"] {
   color-scheme: light;
