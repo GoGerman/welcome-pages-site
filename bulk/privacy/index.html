@@ -45,6 +45,8 @@
           <h2>What is stored, and where</h2>
           <p>The report tab uses session storage for progress, names, destination folders, file types, error codes and download IDs. Addresses needed to retry unfinished files are held in memory for the open job. To identify files previously saved in a ZIP, the extension stores a local index of hashed addresses and Chrome download IDs.</p>
           <p>The extension saves your settings, such as speed, prefix, numbering and subfolder, on this device. “Add to list” keeps selected addresses, names and source pages in a local list until you clear it or start its download. “Copy links” puts addresses on your clipboard and “CSV” exports them to a file only when you request it.</p>
+          <p>From version 0.2.3, the file picker and download report share a review reminder. To limit interruptions, the extension stores a count of completed batches, the next reminder threshold, up to three recent display times, session and pending reminder flags, and whether you opened the store reviews page. These settings stay in the current browser profile. They contain no addresses, file names, file contents or ratings.</p>
+          <p>Opening the reviews page stops further reminders in this profile. You choose whether to leave a rating in the Chrome Web Store. The extension cannot tell whether you did. Write to us opens your email app without automatically sending a message.</p>
           <p>The extension requires no account and contains no analytics, advertising or remote code. It does not send your file list, browsing history or files to the developer or a thumbnail service.</p>
         </section>
         <section>
