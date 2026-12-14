@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Tots els tipus",
   "bulk.demo.control.images": "Imatges",
   "bulk.demo.control.skip": "Omet els fitxers ja desats",
-  "bulk.demo.control.copied": "Copiat"
+  "bulk.demo.control.copied": "Copiat",
+  "bulk.privacy.summary": "Els enllaços enganxats es comproven al dispositiu. Només es contacta amb els llocs que allotgen els fitxers si demanes una baixada o més previsualitzacions. Només «Afegeix a la llista» desa els enllaços a la llista de l’extensió. Els resums d’errors no contenen enllaços ni s’envien automàticament."
 }

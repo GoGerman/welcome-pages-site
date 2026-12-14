@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Tất cả các loại",
   "bulk.demo.control.images": "Hình ảnh",
   "bulk.demo.control.skip": "Bỏ qua các tệp đã lưu",
-  "bulk.demo.control.copied": "Đã sao chép"
+  "bulk.demo.control.copied": "Đã sao chép",
+  "bulk.privacy.summary": "Các liên kết bạn dán được kiểm tra trên thiết bị. Tiện ích chỉ liên hệ với trang lưu trữ tệp khi bạn yêu cầu tải xuống hoặc xem thêm ảnh xem trước. Chỉ thao tác “Thêm vào danh sách” mới lưu liên kết vào danh sách của tiện ích. Bản tóm tắt lỗi không chứa liên kết và không tự động gửi đi."
 }

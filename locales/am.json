@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "ሁሉም አይነቶች",
   "bulk.demo.control.images": "ምስሎች",
   "bulk.demo.control.skip": "ከዚህ በፊት የተቀመጡ ፋይሎችን ዝለል",
-  "bulk.demo.control.copied": "ተቀድቷል"
+  "bulk.demo.control.copied": "ተቀድቷል",
+  "bulk.privacy.summary": "የለጠፏቸው አገናኞች በመሣሪያዎ ላይ ይፈተሻሉ። ለማውረድ ወይም ተጨማሪ ቅድመ እይታ ለማግኘት ሲጠይቁ ብቻ ፋይሎቹ ወዳሉበት ጣቢያ ጥያቄ ይላካል። አገናኞች በቅጥያው ዝርዝር ውስጥ የሚቀመጡት «ወደ ዝርዝር አክል» ሲጫኑ ብቻ ነው። የስህተት ማጠቃለያዎች አገናኞችን አያካትቱም፣ በራስ ሰርም አይላኩም።"
 }

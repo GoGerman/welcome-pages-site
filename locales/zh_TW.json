@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "所有類型",
   "bulk.demo.control.images": "圖片",
   "bulk.demo.control.skip": "略過先前儲存的檔案",
-  "bulk.demo.control.copied": "已複製"
+  "bulk.demo.control.copied": "已複製",
+  "bulk.privacy.summary": "貼上的連結只會在裝置上檢查。只有在你要求下載或載入更多預覽時，擴充功能才會向存放檔案的網站發出要求。選取「加入清單」才會將連結儲存到擴充功能的清單中。錯誤摘要不含連結，也不會自動傳送。"
 }

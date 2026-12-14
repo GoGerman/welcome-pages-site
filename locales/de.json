@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Alle Typen",
   "bulk.demo.control.images": "Bilder",
   "bulk.demo.control.skip": "Bereits gespeicherte Dateien überspringen",
-  "bulk.demo.control.copied": "Kopiert"
+  "bulk.demo.control.copied": "Kopiert",
+  "bulk.privacy.summary": "Eingefügte Links werden auf Ihrem Gerät geprüft. Die Websites erhalten nur auf Ihren Wunsch Anfragen für Downloads oder weitere Vorschaubilder. Nur „Zur Liste hinzufügen“ speichert Links in der Liste der Erweiterung. Fehlerberichte enthalten keine Links und werden nie automatisch gesendet."
 }

@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "所有类型",
   "bulk.demo.control.images": "图片",
   "bulk.demo.control.skip": "跳过之前保存的文件",
-  "bulk.demo.control.copied": "已复制"
+  "bulk.demo.control.copied": "已复制",
+  "bulk.privacy.summary": "粘贴的链接只在本机检查。仅当你要求下载或加载更多预览时，扩展程序才会请求托管文件的网站。只有选择“添加到列表”才会将链接保存在扩展程序的列表中。错误摘要不含链接，也不会自动发送。"
 }

@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Semua jenis",
   "bulk.demo.control.images": "Imej",
   "bulk.demo.control.skip": "Langkau fail yang pernah disimpan",
-  "bulk.demo.control.copied": "Disalin"
+  "bulk.demo.control.copied": "Disalin",
+  "bulk.privacy.summary": "Pautan yang ditampal disemak pada peranti anda. Laman yang mengehos fail hanya dihubungi jika anda meminta muat turun atau pratonton tambahan. Hanya “Tambah pada senarai” menyimpan pautan dalam senarai sambungan. Ringkasan ralat tidak mengandungi pautan dan tidak dihantar secara automatik."
 }

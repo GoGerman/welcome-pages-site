@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Aina zote",
   "bulk.demo.control.images": "Picha",
   "bulk.demo.control.skip": "Ruka faili zilizohifadhiwa awali",
-  "bulk.demo.control.copied": "Imenakiliwa"
+  "bulk.demo.control.copied": "Imenakiliwa",
+  "bulk.privacy.summary": "Viungo unavyobandika hukaguliwa kwenye kifaa chako. Tovuti zenye faili huwasiliana na kiendelezi tu unapoomba kupakua au kuona hakikisho zaidi. Ni “Ongeza kwenye orodha” pekee inayohifadhi viungo kwenye orodha ya kiendelezi. Muhtasari wa hitilafu hauna viungo na hautumwi kiotomatiki."
 }

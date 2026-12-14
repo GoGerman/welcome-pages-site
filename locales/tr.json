@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Tüm türler",
   "bulk.demo.control.images": "Görseller",
   "bulk.demo.control.skip": "Daha önce kaydedilen dosyaları atla",
-  "bulk.demo.control.copied": "Kopyalandı"
+  "bulk.demo.control.copied": "Kopyalandı",
+  "bulk.privacy.summary": "Yapıştırılan bağlantılar cihazınızda kontrol edilir. Dosyaları barındıran sitelere yalnızca indirme veya ek önizleme istediğinizde istek gönderilir. Bağlantıları uzantının listesine yalnızca “Listeye ekle” kaydeder. Hata özetleri bağlantı içermez ve otomatik olarak gönderilmez."
 }

@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Tutti i tipi",
   "bulk.demo.control.images": "Immagini",
   "bulk.demo.control.skip": "Salta i file già salvati",
-  "bulk.demo.control.copied": "Copiato"
+  "bulk.demo.control.copied": "Copiato",
+  "bulk.privacy.summary": "I link incollati vengono controllati sul dispositivo. I siti che ospitano i file vengono contattati solo se richiedi un download o altre anteprime. Solo «Aggiungi all’elenco» salva i link nell’elenco dell’estensione. I riepiloghi degli errori non contengono link e non vengono mai inviati automaticamente."
 }

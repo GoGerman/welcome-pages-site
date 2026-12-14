@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Todos os tipos",
   "bulk.demo.control.images": "Imagens",
   "bulk.demo.control.skip": "Ignorar os ficheiros já guardados",
-  "bulk.demo.control.copied": "Copiado"
+  "bulk.demo.control.copied": "Copiado",
+  "bulk.privacy.summary": "As ligações coladas são verificadas no seu dispositivo. Os sites que alojam os ficheiros só são contactados quando pede uma transferência ou mais pré-visualizações. Só a opção «Adicionar à lista» guarda ligações na lista da extensão. Os resumos de erros não contêm ligações e não são enviados automaticamente."
 }

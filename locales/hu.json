@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Minden típus",
   "bulk.demo.control.images": "Képek",
   "bulk.demo.control.skip": "Korábban mentett fájlok kihagyása",
-  "bulk.demo.control.copied": "Másolva"
+  "bulk.demo.control.copied": "Másolva",
+  "bulk.privacy.summary": "A beillesztett linkek ellenőrzése az eszközén történik. A fájlokat tároló webhelyek csak az Ön kérésére kapnak letöltési vagy további előnézeti kérést. A linkeket csak a „Hozzáadás a listához” művelet menti a bővítmény listájára. A hibaösszesítők nem tartalmaznak linkeket, és a bővítmény nem küldi el őket automatikusan."
 }

@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Kõik tüübid",
   "bulk.demo.control.images": "Pildid",
   "bulk.demo.control.skip": "Jäta varem salvestatud failid vahele",
-  "bulk.demo.control.copied": "Kopeeritud"
+  "bulk.demo.control.copied": "Kopeeritud",
+  "bulk.privacy.summary": "Kleebitud linke kontrollitakse teie seadmes. Failide allalaadimiseks või täiendavate eelvaadete kuvamiseks võetakse saitidega ühendust ainult teie soovil. Lingid lisatakse laienduse loendisse ainult valikuga „Lisa loendisse“. Vigade kokkuvõtted ei sisalda linke ja neid ei saadeta automaatselt."
 }

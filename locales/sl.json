@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Vse vrste",
   "bulk.demo.control.images": "Slike",
   "bulk.demo.control.skip": "Preskoči že shranjene datoteke",
-  "bulk.demo.control.copied": "Kopirano"
+  "bulk.demo.control.copied": "Kopirano",
+  "bulk.privacy.summary": "Prilepljene povezave se preverijo v vaši napravi. Spletna mesta z datotekami prejmejo zahteve za prenos ali dodatne predoglede samo na vašo željo. Povezave se na seznam razširitve shranijo le z možnostjo »Dodaj na seznam«. Povzetki napak ne vsebujejo povezav in se ne pošljejo samodejno."
 }

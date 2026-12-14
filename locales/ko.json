@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "모든 형식",
   "bulk.demo.control.images": "이미지",
   "bulk.demo.control.skip": "이미 저장한 파일 건너뛰기",
-  "bulk.demo.control.copied": "복사됨"
+  "bulk.demo.control.copied": "복사됨",
+  "bulk.privacy.summary": "붙여넣은 링크는 기기에서 확인합니다. 다운로드나 추가 미리보기를 요청할 때만 파일을 제공하는 사이트에 접속합니다. ‘목록에 추가’를 선택해야 링크가 확장 프로그램 목록에 저장됩니다. 오류 요약에는 링크가 포함되지 않으며 자동으로 전송되지 않습니다."
 }

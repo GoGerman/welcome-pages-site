@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "すべての種類",
   "bulk.demo.control.images": "画像",
   "bulk.demo.control.skip": "保存済みのファイルをスキップ",
-  "bulk.demo.control.copied": "コピーしました"
+  "bulk.demo.control.copied": "コピーしました",
+  "bulk.privacy.summary": "貼り付けたリンクは端末上で確認します。ファイルの配信元へリクエストを送るのは、ダウンロードや追加のプレビューを指定したときだけです。「リストに追加」を選んだときだけ、拡張機能のリストにリンクを保存します。エラーの概要にリンクは含まれず、自動送信もされません。"
 }

@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Wszystkie typy",
   "bulk.demo.control.images": "Obrazy",
   "bulk.demo.control.skip": "Pomijaj wcześniej zapisane pliki",
-  "bulk.demo.control.copied": "Skopiowano"
+  "bulk.demo.control.copied": "Skopiowano",
+  "bulk.privacy.summary": "Wklejone linki są sprawdzane na urządzeniu. Witryny przechowujące pliki otrzymują żądania pobrania lub dodatkowego podglądu tylko na Twoje polecenie. Linki trafiają na listę rozszerzenia tylko po wybraniu „Dodaj do listy”. Podsumowania błędów nie zawierają linków i nie są wysyłane automatycznie."
 }

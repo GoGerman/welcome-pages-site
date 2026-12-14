@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Todos os tipos",
   "bulk.demo.control.images": "Imagens",
   "bulk.demo.control.skip": "Pular arquivos já salvos",
-  "bulk.demo.control.copied": "Copiado"
+  "bulk.demo.control.copied": "Copiado",
+  "bulk.privacy.summary": "Os links colados são verificados no seu dispositivo. Os sites que hospedam os arquivos só recebem pedidos de download ou de prévias adicionais quando você solicita. Só a opção “Adicionar à lista” salva os links na lista da extensão. Os resumos de erros não contêm links nem são enviados automaticamente."
 }

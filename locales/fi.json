@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Kaikki tyypit",
   "bulk.demo.control.images": "Kuvat",
   "bulk.demo.control.skip": "Ohita aiemmin tallennetut tiedostot",
-  "bulk.demo.control.copied": "Kopioitu"
+  "bulk.demo.control.copied": "Kopioitu",
+  "bulk.privacy.summary": "Liitetyt linkit tarkistetaan laitteellasi. Tiedostoja isännöiviin sivustoihin otetaan yhteyttä vain, kun pyydät latausta tai lisää esikatselukuvia. Vain ”Lisää luetteloon” tallentaa linkit laajennuksen luetteloon. Virheyhteenvedoissa ei ole linkkejä eikä niitä lähetetä automaattisesti."
 }

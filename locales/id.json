@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Semua jenis",
   "bulk.demo.control.images": "Gambar",
   "bulk.demo.control.skip": "Lewati file yang sudah disimpan",
-  "bulk.demo.control.copied": "Disalin"
+  "bulk.demo.control.copied": "Disalin",
+  "bulk.privacy.summary": "Tautan yang ditempel diperiksa di perangkat Anda. Situs penyedia berkas hanya dihubungi jika Anda meminta unduhan atau pratinjau tambahan. Hanya “Tambahkan ke daftar” yang menyimpan tautan ke daftar ekstensi. Ringkasan kesalahan tidak memuat tautan dan tidak dikirim secara otomatis."
 }

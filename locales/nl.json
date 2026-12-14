@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Alle typen",
   "bulk.demo.control.images": "Afbeeldingen",
   "bulk.demo.control.skip": "Eerder opgeslagen bestanden overslaan",
-  "bulk.demo.control.copied": "Gekopieerd"
+  "bulk.demo.control.copied": "Gekopieerd",
+  "bulk.privacy.summary": "Geplakte links worden op je apparaat gecontroleerd. Alleen als je een download of extra voorbeelden aanvraagt, maakt de extensie contact met de sites die de bestanden aanbieden. Alleen ‘Toevoegen aan lijst’ slaat links op in de lijst van de extensie. Foutoverzichten bevatten geen links en worden nooit automatisch verzonden."
 }

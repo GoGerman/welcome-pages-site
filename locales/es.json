@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Todos los tipos",
   "bulk.demo.control.images": "Imágenes",
   "bulk.demo.control.skip": "Omitir los archivos ya guardados",
-  "bulk.demo.control.copied": "Copiado"
+  "bulk.demo.control.copied": "Copiado",
+  "bulk.privacy.summary": "Los enlaces que pegas se comprueban en tu dispositivo. Solo se contacta con los sitios que alojan los archivos si solicitas una descarga o más vistas previas. Solo «Añadir a la lista» guarda los enlaces en la lista de la extensión. Los resúmenes de errores no incluyen enlaces ni se envían automáticamente."
 }

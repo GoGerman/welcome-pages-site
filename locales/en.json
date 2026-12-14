@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "All types",
   "bulk.demo.control.images": "Images",
   "bulk.demo.control.skip": "Skip previously saved files",
-  "bulk.demo.control.copied": "Copied"
+  "bulk.demo.control.copied": "Copied",
+  "bulk.privacy.summary": "Pasted links are checked locally. Downloads and extra previews contact the hosting sites only on request. Only “Add to list” saves links to the extension’s list. Error summaries contain no links and are never sent automatically."
 }

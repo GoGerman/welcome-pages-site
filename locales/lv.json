@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Visi tipi",
   "bulk.demo.control.images": "Attēli",
   "bulk.demo.control.skip": "Izlaist jau saglabātos failus",
-  "bulk.demo.control.copied": "Nokopēts"
+  "bulk.demo.control.copied": "Nokopēts",
+  "bulk.privacy.summary": "Ielīmētās saites tiek pārbaudītas jūsu ierīcē. Pieprasījumi lejupielādei un papildu priekšskatījumiem tiek nosūtīti vietnēm, kurās atrodas faili, tikai pēc jūsu pieprasījuma. Saites tiek saglabātas paplašinājuma sarakstā tikai ar “Pievienot sarakstam”. Kļūdu kopsavilkumos nav saišu, un tie netiek nosūtīti automātiski."
 }

@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Alle typer",
   "bulk.demo.control.images": "Bilder",
   "bulk.demo.control.skip": "Hopp over filer som er lagret tidligere",
-  "bulk.demo.control.copied": "Kopiert"
+  "bulk.demo.control.copied": "Kopiert",
+  "bulk.privacy.summary": "Lenkene du limer inn, kontrolleres på enheten din. Nettstedene som har filene, kontaktes bare hvis du ber om en nedlasting eller flere forhåndsvisninger. Bare «Legg til i listen» lagrer lenker i listen til utvidelsen. Feilsammendrag inneholder ingen lenker og sendes aldri automatisk."
 }

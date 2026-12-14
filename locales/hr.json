@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Sve vrste",
   "bulk.demo.control.images": "Slike",
   "bulk.demo.control.skip": "Preskoči prethodno spremljene datoteke",
-  "bulk.demo.control.copied": "Kopirano"
+  "bulk.demo.control.copied": "Kopirano",
+  "bulk.privacy.summary": "Zalijepljene poveznice provjeravaju se na vašem uređaju. Zahtjevi za preuzimanje ili dodatne pretpreglede šalju se web-lokacijama s datotekama samo na vaš zahtjev. Samo „Dodaj na popis” sprema poveznice na popis proširenja. Sažeci pogrešaka ne sadrže poveznice i ne šalju se automatski."
 }

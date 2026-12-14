@@ -106,5 +106,6 @@
   "bulk.demo.control.allTypes": "Alla typer",
   "bulk.demo.control.images": "Bilder",
   "bulk.demo.control.skip": "Hoppa över tidigare sparade filer",
-  "bulk.demo.control.copied": "Kopierat"
+  "bulk.demo.control.copied": "Kopierat",
+  "bulk.privacy.summary": "Inklistrade länkar kontrolleras på din enhet. Webbplatserna där filerna finns kontaktas bara när du begär en nedladdning eller fler förhandsvisningar. Bara ”Lägg till i listan” sparar länkar i tilläggets lista. Felsammanfattningar innehåller inga länkar och skickas aldrig automatiskt."
 }
