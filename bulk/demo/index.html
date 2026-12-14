@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title data-i18n="bulk.demo.title">Landscape workshop</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../assets/locale.css">
+  <link rel="stylesheet" href="../../assets/bfd-demo.css">
+  <script type="module" src="../../assets/welcome.js"></script>
+  <script defer src="../../assets/bfd-demo.js"></script>
+</head>
+<body data-project="bulk">
+  <header class="topbar">
+    <a href="../" data-language-link data-demo-back><span class="arrow" aria-hidden="true">←</span><span data-i18n="demo.back">Back to guide</span></a>
+    <div class="language-picker" data-language-picker hidden>
+      <span id="language-label" data-i18n="common.language.label">Language</span>
+      <select data-language-select aria-labelledby="language-label">
+        <option value="auto" data-i18n="common.language.auto">Browser default</option>
+      </select>
+    </div>
+  </header>
+  <main>
+    <p class="language-status" data-language-status data-i18n="common.language.fallback" role="status" hidden>Some of this guide is shown in English.</p>
+    <p class="desktop" data-i18n="demo.desktop">To run the extension, use Chrome on a computer.</p>
+
+    <div class="intro">
+      <h1 data-i18n="bulk.demo.title">Landscape workshop</h1>
+      <a href="https://chromewebstore.google.com/detail/bulk-file-downloader/dpknbafmbgnabhhjhicfgdbjdfikfini" data-i18n="demo.store">Get the extension on the Chrome Web Store</a>
+    </div>
+    <ol class="instructions" role="list">
+      <li data-i18n="bulk.demo.open">Click the <strong data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</strong> icon while on this tab. Check that all 15 files are selected.</li>
+      <li data-i18n="bulk.demo.filter">Try PDF (5), then return to “<strong data-i18n-part="all" data-i18n="bulk.demo.control.allTypes">All types</strong>” (15). For just one group, leave PDF or “<strong data-i18n-part="images" data-i18n="bulk.demo.control.images">Images</strong>” (10) selected.</li>
+      <li data-i18n="bulk.demo.zip">Click “<strong data-i18n-part="zip" data-i18n="bulk.control.zip">Save ZIP</strong>”. If asked, click it again in the report and allow access to this site.</li>
+    </ol>
+    <p class="help" data-i18n="bulk.demo.help">If you decline, “<strong data-i18n-part="download" data-i18n="bulk.control.download">Download files</strong>” saves the files separately. To save again, uncheck “<strong data-i18n-part="skip" data-i18n="bulk.demo.control.skip">Skip previously saved files</strong>”.</p>
+
+    <div class="copy">
+      <button type="button" id="copy-links" hidden data-i18n="bulk.demo.copy">Copy 15 links</button>
+      <span role="status" aria-live="polite">
+        <span id="copied" hidden data-i18n="bulk.demo.control.copied">Copied</span>
+        <span id="manual" hidden data-i18n="bulk.demo.manual">Copy the selected links manually.</span>
+      </span>
+    </div>
+    <textarea id="links" dir="ltr" readonly hidden rows="5" aria-labelledby="manual"></textarea>
+
+    <section aria-labelledby="docs-title">
+      <h2 id="docs-title" dir="ltr">5 PDF <small>EN</small></h2>
+      <div class="grid documents">
+        <a href="files/01-horizon.pdf" type="application/pdf" dir="ltr" hreflang="en">01-horizon.pdf</a>
+        <a href="files/02-focus.pdf" type="application/pdf" dir="ltr" hreflang="en">02-focus.pdf</a>
+        <a href="files/03-depth.pdf" type="application/pdf" dir="ltr" hreflang="en">03-depth.pdf</a>
+        <a href="files/04-palette.pdf" type="application/pdf" dir="ltr" hreflang="en">04-palette.pdf</a>
+        <a href="files/05-contrast.pdf" type="application/pdf" dir="ltr" hreflang="en">05-contrast.pdf</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="images-title">
+      <h2 id="images-title"><span data-i18n="bulk.demo.images">10 images</span> <small dir="ltr">PNG · 1200 × 800</small></h2>
+      <div class="grid pictures">
+        <a href="files/amber-sails.png" type="image/png">
+          <img src="files/amber-sails.png" width="1200" height="800" alt="Amber sails" data-i18n-alt="bulk.demo.sails">
+          <span dir="ltr">amber-sails.png</span>
+        </a>
+        <a href="files/blue-ridge.png" type="image/png">
+          <img src="files/blue-ridge.png" width="1200" height="800" alt="Blue ridge" data-i18n-alt="bulk.demo.ridge">
+          <span dir="ltr">blue-ridge.png</span>
+        </a>
+        <a href="files/red-balloon.png" type="image/png">
+          <img src="files/red-balloon.png" width="1200" height="800" alt="Red balloon" data-i18n-alt="bulk.demo.balloon">
+          <span dir="ltr">red-balloon.png</span>
+        </a>
+        <a href="files/watch-light.png" type="image/png">
+          <img src="files/watch-light.png" width="1200" height="800" alt="Lighthouse" data-i18n-alt="bulk.demo.lighthouse">
+          <span dir="ltr">watch-light.png</span>
+        </a>
+        <a href="files/evening-train.png" type="image/png">
+          <img src="files/evening-train.png" width="1200" height="800" alt="Evening train" data-i18n-alt="bulk.demo.train">
+          <span dir="ltr">evening-train.png</span>
+        </a>
+        <a href="files/tidal-pools.png" type="image/png">
+          <img src="files/tidal-pools.png" width="1200" height="800" alt="Tidal pools" data-i18n-alt="bulk.demo.pools">
+          <span dir="ltr">tidal-pools.png</span>
+        </a>
+        <a href="files/ochre-pass.png" type="image/png">
+          <img src="files/ochre-pass.png" width="1200" height="800" alt="Ochre pass" data-i18n-alt="bulk.demo.pass">
+          <span dir="ltr">ochre-pass.png</span>
+        </a>
+        <a href="files/violet-harbor.png" type="image/png">
+          <img src="files/violet-harbor.png" width="1200" height="800" alt="Violet harbor" data-i18n-alt="bulk.demo.harbor">
+          <span dir="ltr">violet-harbor.png</span>
+        </a>
+        <a href="files/mirror-lake.png" type="image/png">
+          <img src="files/mirror-lake.png" width="1200" height="800" alt="Mirror lake" data-i18n-alt="bulk.demo.lake">
+          <span dir="ltr">mirror-lake.png</span>
+        </a>
+        <a href="files/midnight-city.png" type="image/png">
+          <img src="files/midnight-city.png" width="1200" height="800" alt="Midnight city" data-i18n-alt="bulk.demo.city">
+          <span dir="ltr">midnight-city.png</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="repeat" aria-labelledby="repeat-title">
+      <h2 id="repeat-title" data-i18n="bulk.usage.step1.title">Open a page with file links</h2>
+      <p data-i18n="bulk.usage.step2.body">Click <strong data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</strong> on Chrome’s toolbar. It lists every file linked on that page.</p>
+    </section>
+  </main>
+</body>
+</html>

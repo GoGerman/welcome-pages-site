@@ -9,13 +9,14 @@
   <link rel="stylesheet" href="../assets/welcome.css">
   <link rel="stylesheet" href="../assets/locale.css">
   <link rel="stylesheet" href="../assets/meta-quick-start.css">
+  <link rel="stylesheet" href="../assets/first-run.css">
   <script src="../assets/welcome.js" type="module"></script>
   <script src="../assets/meta-quick-start.js" type="module"></script>
   <script src="../assets/meta-install-welcome.js" defer></script>
   <script src="../assets/confetti.js" defer></script>
 </head>
 <body class="meta-quick-start" data-project="meta">
-  <main class="welcome meta-visual-guide" data-welcome data-mode="pin" data-step="icon">
+  <main class="first-run welcome meta-visual-guide" data-welcome data-mode="pin" data-step="icon">
     <header class="guide-header">
       <div class="guide-brand"><img src="../assets/meta.png" alt="" width="28" height="28"><span data-i18n="meta.name">Meta Description Checker</span></div>
       <div class="language-picker" data-language-picker hidden>
@@ -31,92 +32,92 @@
     </header>
     <p class="language-status" data-language-status data-i18n="common.language.fallback" role="status" hidden>Some of this guide is shown in English.</p>
 
-    <div class="guide-intro" aria-live="polite">
-      <section id="pin" class="meta-for-icon" data-guide="pin" aria-labelledby="pin-title">
-        <h1 id="pin-title" tabindex="-1" data-i18n="meta.visual.pinTitle">Find the Meta icon</h1>
-        <p data-i18n="meta.visual.pinGuide">Open Extensions with the puzzle icon. Pin <strong data-i18n-part="name" data-i18n="meta.name">Meta Description Checker</strong>, then click its icon on the page you want to check.</p>
-      </section>
-      <section id="usage" class="meta-for-icon" data-guide="usage" aria-labelledby="usage-title">
-        <h1 id="usage-title" tabindex="-1" data-i18n="meta.usage.heading">Inspect your first page</h1>
-        <p data-i18n="meta.v3.steps">Click <strong data-i18n-part="product" data-i18n="meta.name">Meta Description Checker</strong> on the toolbar. The scan starts right away and the report opens in the side panel.</p>
-      </section>
-      <section id="meta-scan-guide" class="meta-for-scan" aria-labelledby="scan-title">
-        <h1 id="scan-title" tabindex="-1" data-i18n="meta.usage.heading">Inspect your first page</h1>
-        <p data-i18n="meta.v3.steps">Click <strong data-i18n-part="product" data-i18n="meta.name">Meta Description Checker</strong> on the toolbar. The scan starts right away and the report opens in the side panel.</p>
-      </section>
+    <div class="first-task">
+      <div class="first-copy">
+        <h1 id="first-title" tabindex="-1" data-i18n="meta.first.result">Fix the page and compare reports</h1>
+        <div class="first-next" aria-live="polite">
+          <p data-guide="pin" data-i18n="demo.menu">Open the example and choose <strong dir="auto" data-i18n-part="product" data-i18n="meta.name">Meta Description Checker</strong> from Chrome’s Extensions menu. Use the pin to keep it on the toolbar.</p>
+          <p data-guide="usage" data-i18n="demo.toolbar">Open the example, then click <strong dir="auto" data-i18n-part="product" data-i18n="meta.name">Meta Description Checker</strong> on the Chrome toolbar.</p>
+        </div>
+        <p class="desktop-note" data-i18n="demo.desktop">To run the extension, use Chrome on a computer.</p>
+        <a data-demo-link data-language-link class="guide-example" href="./demo/">
+          <span data-i18n="demo.try">Try it now</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+        </a>
+        <a class="store-link" href="https://chromewebstore.google.com/detail/meta-description-checker/dnbhdiecmaaemddnnaahfidnemicanhh" rel="noreferrer" data-i18n="demo.store">Get the extension on the Chrome Web Store</a>
+      </div>
+      <div class="first-visual">
+        <figure id="pin" class="guide-photo meta-for-icon" data-guide="pin" data-shot="pin">
+          <div class="guide-image">
+            <img src="../assets/meta-pin.webp" width="688" height="508" alt="Chrome toolbar screenshot" data-i18n-alt="meta.visual.chromePhoto">
+            <span class="guide-mark mark-one" aria-hidden="true"><b>1</b></span>
+            <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
+          </div>
+          <figcaption data-i18n="meta.visual.chromePhoto">Chrome toolbar screenshot</figcaption>
+        </figure>
+        <figure id="usage" class="guide-photo meta-for-icon" data-guide="usage" data-shot="window">
+          <div class="guide-image" data-photo-language="en">
+            <img src="../assets/meta-window-en.webp" width="1640" height="1080" alt="Chrome window with the side panel open" data-i18n-alt="meta.v2.windowPhoto">
+            <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
+            <svg class="guide-pointer" viewBox="0 0 820 540" aria-hidden="true" focusable="false">
+              <circle class="pointer-ring" cx="660" cy="62.5" r="20"/>
+              <path class="pointer-line" d="M452 20C540 14 610 16 650 40"/>
+              <path class="pointer-line" d="M642.8 28 650 40 636 39.3"/>
+              <rect class="pointer-badge" x="427" y="10" width="22" height="22" rx="5"/>
+              <text class="pointer-number" x="438" y="21">1</text>
+            </svg>
+          </div>
+          <div class="guide-image" data-photo-language="ru">
+            <img src="../assets/meta-window-ru.webp" width="1640" height="1080" alt="Chrome window with the side panel open" data-i18n-alt="meta.v2.windowPhoto">
+            <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
+            <svg class="guide-pointer" viewBox="0 0 820 540" aria-hidden="true" focusable="false">
+              <circle class="pointer-ring" cx="660" cy="62.5" r="20"/>
+              <path class="pointer-line" d="M452 20C540 14 610 16 650 40"/>
+              <path class="pointer-line" d="M642.8 28 650 40 636 39.3"/>
+              <rect class="pointer-badge" x="427" y="10" width="22" height="22" rx="5"/>
+              <text class="pointer-number" x="438" y="21">1</text>
+            </svg>
+          </div>
+          <figcaption><span data-i18n="meta.v2.windowPhoto">Chrome window with the side panel open</span> · <bdi>0.1.13</bdi></figcaption>
+        </figure>
+        <figure id="meta-scan-guide" class="guide-photo meta-for-scan" data-shot="window">
+          <div class="guide-image" data-photo-language="en">
+            <img src="../assets/meta-window-en.webp" width="1640" height="1080" alt="Chrome window with the side panel open" data-i18n-alt="meta.v2.windowPhoto" loading="lazy">
+            <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
+            <svg class="guide-pointer" viewBox="0 0 820 540" aria-hidden="true" focusable="false">
+              <circle class="pointer-ring" cx="660" cy="62.5" r="20"/>
+              <path class="pointer-line" d="M452 20C540 14 610 16 650 40"/>
+              <path class="pointer-line" d="M642.8 28 650 40 636 39.3"/>
+              <rect class="pointer-badge" x="427" y="10" width="22" height="22" rx="5"/>
+              <text class="pointer-number" x="438" y="21">1</text>
+            </svg>
+          </div>
+          <div class="guide-image" data-photo-language="ru">
+            <img src="../assets/meta-window-ru.webp" width="1640" height="1080" alt="Chrome window with the side panel open" data-i18n-alt="meta.v2.windowPhoto" loading="lazy">
+            <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
+            <svg class="guide-pointer" viewBox="0 0 820 540" aria-hidden="true" focusable="false">
+              <circle class="pointer-ring" cx="660" cy="62.5" r="20"/>
+              <path class="pointer-line" d="M452 20C540 14 610 16 650 40"/>
+              <path class="pointer-line" d="M642.8 28 650 40 636 39.3"/>
+              <rect class="pointer-badge" x="427" y="10" width="22" height="22" rx="5"/>
+              <text class="pointer-number" x="438" y="21">1</text>
+            </svg>
+          </div>
+          <figcaption><span data-i18n="meta.v2.windowPhoto">Chrome window with the side panel open</span> · <bdi>0.1.13</bdi></figcaption>
+        </figure>
+        <p class="illustration-note meta-for-icon" data-illustration-note data-i18n="common.screenshot.illustration" hidden>These screenshots illustrate the English interface. Follow the written steps in your language.</p>
+        <p class="illustration-note meta-for-scan meta-scan-note" data-illustration-note data-i18n="common.screenshot.illustration" hidden>These screenshots illustrate the English interface. Follow the written steps in your language.</p>
+
+        <nav class="guide-actions" aria-label="Get started · Meta Description Checker" data-i18n-aria-label="meta.title">
+          <a class="guide-link mode-switch meta-for-icon" data-guide="pin" href="#usage" data-i18n="meta.visual.alreadyPinned">My icon is already pinned</a>
+          <a class="guide-link mode-switch meta-for-icon" data-guide="usage" href="#pin" data-i18n="meta.visual.showPin">How to pin the icon</a>
+          <button class="guide-link" type="button" data-meta-step aria-controls="meta-scan-guide" aria-expanded="false" hidden>
+            <span class="meta-for-icon" data-i18n="meta.v3.showReport">See where the report opens</span><span class="guide-arrow meta-for-icon" aria-hidden="true">→</span>
+            <span class="meta-for-scan" data-i18n="meta.visual.showIcon">Find the icon</span><span class="guide-arrow meta-for-scan" aria-hidden="true">←</span>
+          </button>
+        </nav>
+      </div>
     </div>
-
-    <figure class="guide-photo meta-for-icon" data-guide="pin" data-shot="pin">
-      <div class="guide-image">
-        <img src="../assets/meta-pin.webp" width="688" height="508" alt="">
-        <span class="guide-mark mark-one" aria-hidden="true"><b>1</b></span>
-        <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
-      </div>
-      <figcaption data-i18n="meta.visual.chromePhoto">Chrome toolbar screenshot</figcaption>
-    </figure>
-    <figure class="guide-photo meta-for-icon" data-guide="usage" data-shot="window">
-      <div class="guide-image" data-photo-language="en">
-        <img src="../assets/meta-window-en.webp" width="1640" height="1080" alt="">
-        <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
-        <svg class="guide-pointer" viewBox="0 0 820 540" aria-hidden="true" focusable="false">
-          <circle class="pointer-ring" cx="660" cy="62.5" r="20"/>
-          <path class="pointer-line" d="M452 20C540 14 610 16 650 40"/>
-          <path class="pointer-line" d="M642.8 28 650 40 636 39.3"/>
-          <rect class="pointer-badge" x="427" y="10" width="22" height="22" rx="5"/>
-          <text class="pointer-number" x="438" y="21">1</text>
-        </svg>
-      </div>
-      <div class="guide-image" data-photo-language="ru">
-        <img src="../assets/meta-window-ru.webp" width="1640" height="1080" alt="">
-        <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
-        <svg class="guide-pointer" viewBox="0 0 820 540" aria-hidden="true" focusable="false">
-          <circle class="pointer-ring" cx="660" cy="62.5" r="20"/>
-          <path class="pointer-line" d="M452 20C540 14 610 16 650 40"/>
-          <path class="pointer-line" d="M642.8 28 650 40 636 39.3"/>
-          <rect class="pointer-badge" x="427" y="10" width="22" height="22" rx="5"/>
-          <text class="pointer-number" x="438" y="21">1</text>
-        </svg>
-      </div>
-      <figcaption data-i18n="meta.v2.windowPhoto">Chrome window with the side panel open</figcaption>
-    </figure>
-    <figure class="guide-photo meta-for-scan" data-shot="window">
-      <div class="guide-image" data-photo-language="en">
-        <img src="../assets/meta-window-en.webp" width="1640" height="1080" alt="" loading="lazy">
-        <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
-        <svg class="guide-pointer" viewBox="0 0 820 540" aria-hidden="true" focusable="false">
-          <circle class="pointer-ring" cx="660" cy="62.5" r="20"/>
-          <path class="pointer-line" d="M452 20C540 14 610 16 650 40"/>
-          <path class="pointer-line" d="M642.8 28 650 40 636 39.3"/>
-          <rect class="pointer-badge" x="427" y="10" width="22" height="22" rx="5"/>
-          <text class="pointer-number" x="438" y="21">1</text>
-        </svg>
-      </div>
-      <div class="guide-image" data-photo-language="ru">
-        <img src="../assets/meta-window-ru.webp" width="1640" height="1080" alt="" loading="lazy">
-        <span class="guide-mark mark-two" aria-hidden="true"><b>2</b></span>
-        <svg class="guide-pointer" viewBox="0 0 820 540" aria-hidden="true" focusable="false">
-          <circle class="pointer-ring" cx="660" cy="62.5" r="20"/>
-          <path class="pointer-line" d="M452 20C540 14 610 16 650 40"/>
-          <path class="pointer-line" d="M642.8 28 650 40 636 39.3"/>
-          <rect class="pointer-badge" x="427" y="10" width="22" height="22" rx="5"/>
-          <text class="pointer-number" x="438" y="21">1</text>
-        </svg>
-      </div>
-      <figcaption data-i18n="meta.v2.windowPhoto">Chrome window with the side panel open</figcaption>
-    </figure>
-    <p class="illustration-note meta-for-icon" data-illustration-note data-i18n="common.screenshot.illustration" hidden>These screenshots illustrate the English interface. Follow the written steps in your language.</p>
-    <p class="illustration-note meta-for-scan meta-scan-note" data-illustration-note data-i18n="common.screenshot.illustration" hidden>These screenshots illustrate the English interface. Follow the written steps in your language.</p>
-
-    <nav class="guide-actions" aria-label="Get started · Meta Description Checker" data-i18n-aria-label="meta.title">
-      <a class="guide-link mode-switch meta-for-icon" data-guide="pin" href="#usage" data-i18n="meta.visual.alreadyPinned">My icon is already pinned</a>
-      <a class="guide-link mode-switch meta-for-icon" data-guide="usage" href="#pin" data-i18n="meta.visual.showPin">How to pin the icon</a>
-      <button class="guide-link" type="button" data-meta-step aria-controls="meta-scan-guide" aria-expanded="false" hidden>
-        <span class="meta-for-icon" data-i18n="meta.v3.showReport">See where the report opens</span><span class="guide-arrow meta-for-icon" aria-hidden="true">→</span>
-        <span class="meta-for-scan" data-i18n="meta.visual.showIcon">Find the icon</span><span class="guide-arrow meta-for-scan" aria-hidden="true">←</span>
-      </button>
-      <a class="guide-example" href="https://developer.chrome.com/docs/extensions/" target="_blank" rel="noopener noreferrer"><span data-i18n="meta.visual.example">Open example</span><span aria-hidden="true">↗</span></a>
-    </nav>
-    <noscript><p>Open the example page and choose Meta Description Checker from Chrome’s Extensions menu. The scan starts right away and the report opens in the side panel.</p></noscript>
 
     <footer class="guide-footer">
       <a href="./privacy/" hreflang="en" data-i18n="common.privacy.policy">Privacy Policy</a>

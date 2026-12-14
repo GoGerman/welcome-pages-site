@@ -127,7 +127,7 @@ function protectSelectBounds(select) {
   });
   for (const type of ['touchstart', 'touchend']) {
     select.addEventListener(type, event => {
-      if (Array.from(event.changedTouches).some(touch => !isInside(touch))) event.preventDefault();
+      if (event.cancelable && Array.from(event.changedTouches).some(touch => !isInside(touch))) event.preventDefault();
     }, {passive: false});
   }
 }
@@ -208,10 +208,28 @@ export async function startLanguages(request) {
     document.documentElement.lang = browserTag(displayed);
     document.documentElement.dir = rightToLeft.has(displayed) ? 'rtl' : 'ltr';
     for (const note of notes) note.hidden = displayed === 'en';
-    status.hidden = code === 'en' || translatedCount === messages.length;
+    if (status) status.hidden = code === 'en' || translatedCount === messages.length;
+    window.dispatchEvent(new CustomEvent('welcome-language', {detail: {locale: displayed}}));
   }
 
-  const initialPreference = choice(new URLSearchParams(location.search).get('lang')) ?? choice(readPreference());
+  // A demo can change the selected language before the browser's Back button
+  // restores the original, now stale, guide URL. Limit the handoff to this tab.
+  const back = document.querySelector('[data-demo-back]');
+  const guide = document.querySelector('[data-demo-link]');
+  const returnKey = 'welcomeplugin.returnLanguage.' + (back?.pathname ?? location.pathname);
+  function takeReturnLanguage(restoring) {
+    if (!guide) return;
+    try {
+      const saved = sessionStorage.getItem(returnKey);
+      sessionStorage.removeItem(returnKey);
+      if (restoring) return choice(saved);
+    } catch { /* A normal return link always carries the selected language. */ }
+  }
+  const returning = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+  const restored = takeReturnLanguage(returning);
+  if (restored) setURLPreference(restored);
+  const urlLanguage = restored ?? choice(new URLSearchParams(location.search).get('lang'));
+  const initialPreference = urlLanguage ?? choice(readPreference());
   let preference = initialPreference ?? 'auto';
   const browserLanguage = browserLocale(canonical);
   let locale = preference === 'auto' ? browserLanguage : preference;
@@ -221,8 +239,8 @@ export async function startLanguages(request) {
     select.value = preference;
     for (const {element,url} of links) {
       // Carry the language to another guide, but never the extension ID or pin state.
-      if (preference === 'auto') url.searchParams.delete('lang');
-      else url.searchParams.set('lang', preference);
+      if (preference === 'auto' && locale === browserLanguage) url.searchParams.delete('lang');
+      else url.searchParams.set('lang', locale);
       element.href = url.pathname + url.search + url.hash;
     }
     void paint(locale);
@@ -235,6 +253,8 @@ export async function startLanguages(request) {
   let syncTimer;
   let paired = false;
   let pairedAutomaticLanguage;
+  let lastAppLanguage;
+  let useLinkLanguage = Boolean(urlLanguage);
 
   async function synchronize() {
     clearTimeout(syncTimer);
@@ -250,6 +270,15 @@ export async function startLanguages(request) {
       const nextLocale = canonical(response?.locale);
       if (revision !== currentRevision || !nextPreference || !nextLocale || (pending && response.ok !== true)) return;
 
+      // Reading the app must not undo an explicit link or write it to the app.
+      // Follow subsequent deliberate changes made in the paired extension.
+      const appLanguage = nextPreference + '/' + nextLocale;
+      if (lastAppLanguage && lastAppLanguage !== appLanguage) useLinkLanguage = false;
+      lastAppLanguage = appLanguage;
+      if (useLinkLanguage && !pending) {
+        paired = true;
+        return;
+      }
       if (!pending && paired && preference !== nextPreference) {
         savePreference(nextPreference);
         setURLPreference(nextPreference);
@@ -277,6 +306,10 @@ export async function startLanguages(request) {
   select.addEventListener('change', () => {
     const next = choice(select.value);
     if (!next) return;
+    if (back) {
+      try { sessionStorage.setItem(returnKey, next); } catch { /* Optional Back support. */ }
+    }
+    useLinkLanguage = false;
     preference = next;
     locale = next === 'auto' ? (pairedAutomaticLanguage ?? browserLocale(canonical)) : next;
     savePreference(next);
@@ -288,7 +321,19 @@ export async function startLanguages(request) {
   });
   document.addEventListener('visibilitychange', synchronize);
   window.addEventListener('focus', synchronize);
-  window.addEventListener('pageshow', synchronize);
+  window.addEventListener('pageshow', event => {
+    const next = event.persisted && takeReturnLanguage(true);
+    if (next) {
+      preference = next;
+      locale = next === 'auto' ? browserLocale(canonical) : next;
+      useLinkLanguage = true;
+      pendingPreference = undefined;
+      revision++;
+      setURLPreference(next);
+      display();
+    }
+    void synchronize();
+  });
   window.addEventListener('languagechange', () => {
     const browserLanguage = browserLocale(canonical);
     if (!pairedAutomaticLanguage) updateAutomaticName(browserLanguage);

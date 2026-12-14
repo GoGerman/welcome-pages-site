@@ -8,14 +8,14 @@
   <link rel="icon" href="../assets/bulk.png" type="image/png">
   <link rel="stylesheet" href="../assets/welcome.css">
   <link rel="stylesheet" href="../assets/locale.css">
+  <link rel="stylesheet" href="../assets/first-run.css">
   <script src="../assets/welcome.js" type="module"></script>
   <script src="../assets/confetti.js" defer></script>
 </head>
 <body data-project="bulk">
-  <main class="welcome" data-welcome data-mode="pin">
-    <header class="product">
-      <img src="../assets/bulk.png" alt="" width="48" height="48">
-      <p data-i18n="bulk.name">Bulk File Downloader</p>
+  <main class="first-run welcome" data-welcome data-mode="pin">
+    <header class="guide-header">
+      <div class="guide-brand"><img src="../assets/bulk.png" width="30" height="30" alt=""><span data-i18n="bulk.name">Bulk File Downloader</span></div>
       <div class="language-picker" data-language-picker hidden>
         <span id="language-label" data-i18n="common.language.label">Language</span>
         <select data-language-select aria-labelledby="language-label">
@@ -25,48 +25,47 @@
     </header>
     <p class="language-status" data-language-status data-i18n="common.language.fallback" role="status" hidden>Some of this guide is shown in English.</p>
 
-    <section id="pin" class="mode pin-mode" data-guide="pin" aria-labelledby="pin-title">
-      <span class="toolbar-cue" aria-hidden="true"></span>
-      <header class="guide-intro">
-        <h1 id="pin-title" tabindex="-1" data-i18n="common.pin.welcome">Welcome to <span data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</span></h1>
-        <p data-i18n="bulk.pin.summary">Find the files linked on a web page and download the ones you need in one batch.</p>
-        <a class="mode-switch" href="#usage" data-i18n="common.mode.showUsage">Already pinned? See how to use it.</a>
-      </header>
-      <ol class="pin-steps" role="list">
-        <li>
-          <div class="pin-step-copy">
-            <h2 data-i18n="common.pin.heading">Pin the extension</h2>
-            <p data-i18n="common.pin.instructions">Click <strong data-i18n-part="extensions" data-i18n="common.chrome.extensions">Extensions</strong> in the Chrome toolbar, then click the <strong data-i18n-part="pin" data-i18n="common.chrome.pin">pin</strong> beside <span data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</span>.</p>
-          </div>
+    <div class="first-task">
+      <div class="first-copy">
+        <h1 id="first-title" tabindex="-1" data-i18n="bulk.first.result">Save 5 PDFs and 10 images in one ZIP</h1>
+        <div class="first-next" aria-live="polite">
+          <p data-guide="pin" data-i18n="demo.menu">Open the example and choose <strong dir="auto" data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</strong> from Chrome’s Extensions menu. Use the pin to keep it on the toolbar.</p>
+          <p data-guide="usage" data-i18n="demo.toolbar">Open the example, then click <strong dir="auto" data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</strong> on the Chrome toolbar.</p>
+        </div>
+        <p class="desktop-note" data-i18n="demo.desktop">To run the extension, use Chrome on a computer.</p>
+        <a data-demo-link data-language-link class="guide-example" href="./demo/">
+          <span data-i18n="demo.try">Try it now</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+        </a>
+        <a class="store-link" href="https://chromewebstore.google.com/detail/bulk-file-downloader/dpknbafmbgnabhhjhicfgdbjdfikfini" rel="noreferrer" data-i18n="demo.store">Get the extension on the Chrome Web Store</a>
+      </div>
+      <div class="first-visual">
+        <section id="pin" data-guide="pin" aria-labelledby="pin-title">
+          <h2 id="pin-title" class="first-caption" data-i18n="common.screenshot.chrome">Chrome screenshots</h2>
           <figure class="pin-photo pin-photo--menu">
             <img src="../assets/bulk-pin.webp" width="688" height="508" alt="Chrome’s Extensions menu open, with the puzzle-piece button and the pin beside Bulk File Downloader." data-i18n-alt="bulk.pin.menuAlt">
             <span class="pin-marker pin-marker--extensions" aria-hidden="true"></span>
             <span class="pin-marker pin-marker--pin" aria-hidden="true"></span>
           </figure>
-        </li>
-        <li>
-          <div class="pin-step-copy">
-            <h2 data-i18n="common.pin.openHeading">Open the extension</h2>
-            <p data-i18n="bulk.pin.open">Open a page with file links and click <strong data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</strong> on your Chrome toolbar.</p>
-          </div>
+          <a class="mode-switch" href="#usage" data-i18n="common.mode.showUsage">Already pinned? See how to use it.</a>
+        </section>
+        <div data-guide="usage">
           <figure class="pin-photo pin-photo--pinned">
             <img src="../assets/bulk-pinned.webp" width="806" height="102" alt="The green Bulk File Downloader icon pinned beside Chrome’s Extensions button." data-i18n-alt="bulk.pin.pinnedAlt">
             <span class="pin-marker pin-marker--icon" aria-hidden="true"></span>
           </figure>
-        </li>
-      </ol>
-      <p class="illustration-note" data-illustration-note data-i18n="common.screenshot.illustration" hidden>These screenshots illustrate the English interface. Follow the written steps in your language.</p>
-      <p class="pin-caption" data-i18n="common.screenshot.chrome">Chrome screenshots</p>
-    </section>
+          <a class="mode-switch" href="#pin" data-i18n="common.mode.showPin">Show how to pin it</a>
+        </div>
+        <p class="illustration-note" data-illustration-note data-i18n="common.screenshot.illustration" hidden>These screenshots illustrate the English interface. Follow the written steps in your language.</p>
+      </div>
+    </div>
 
-    <section id="usage" class="mode usage-mode" data-guide="usage" aria-labelledby="usage-title">
-      <h1 id="usage-title" tabindex="-1" data-i18n="bulk.usage.heading">Download the files from your first page</h1>
-      <a class="mode-switch" href="#pin" data-i18n="common.mode.showPin">Show how to pin it</a>
-      <p class="illustration-note" data-illustration-note data-i18n="common.screenshot.illustration" hidden>These screenshots illustrate the English interface. Follow the written steps in your language.</p>
+    <section id="usage" class="usage-mode" data-guide="usage" aria-labelledby="usage-title">
+      <h2 id="usage-title" data-i18n="bulk.usage.heading">Download the files from your first page</h2>
       <ol class="steps">
         <li>
           <div class="step-copy">
-            <h2 data-i18n="bulk.usage.step1.title">Open a page with file links</h2>
+            <h3 data-i18n="bulk.usage.step1.title">Open a page with file links</h3>
             <p data-i18n="bulk.usage.step1.body">Go to the web page that lists the documents, for example a supplier library or a course reading list.</p>
           </div>
           <figure class="screenshot">
@@ -75,7 +74,7 @@
         </li>
         <li>
           <div class="step-copy">
-            <h2 data-i18n="bulk.usage.step2.title">Click the extension</h2>
+            <h3 data-i18n="bulk.usage.step2.title">Click the extension</h3>
             <p data-i18n="bulk.usage.step2.body">Click <strong data-i18n-part="product" data-i18n="bulk.name">Bulk File Downloader</strong> on Chrome’s toolbar. It lists every file linked on that page.</p>
           </div>
           <figure class="screenshot">
@@ -84,7 +83,7 @@
         </li>
         <li>
           <div class="step-copy">
-            <h2 data-i18n="bulk.usage.step3.title">Choose the files</h2>
+            <h3 data-i18n="bulk.usage.step3.title">Choose the files</h3>
             <p data-i18n="bulk.usage.step3.body">Pick a file type or search by name, then check the files you want.</p>
           </div>
           <figure class="screenshot">
@@ -93,7 +92,7 @@
         </li>
         <li>
           <div class="step-copy">
-            <h2 data-i18n="bulk.usage.step4.title">Download them</h2>
+            <h3 data-i18n="bulk.usage.step4.title">Download them</h3>
             <p data-i18n="bulk.usage.step4.body">Click <strong data-i18n-part="download" data-i18n="bulk.control.download">Download files</strong>, or <strong data-i18n-part="zip" data-i18n="bulk.control.zip">Save ZIP</strong> for one archive. A report tab shows what was saved and what failed.</p>
           </div>
           <figure class="screenshot">
@@ -102,8 +101,9 @@
         </li>
       </ol>
     </section>
+
     <footer class="guide-footer">
-      <a href="./privacy/" hreflang="en" data-i18n="common.privacy.policy">Privacy Policy</a>
+      <a href="./privacy/" data-language-link data-i18n="common.privacy.policy">Privacy Policy</a>
     </footer>
   </main>
 </body>
