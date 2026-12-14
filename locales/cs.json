@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Obrázky",
   "bulk.demo.control.skip": "Přeskočit již uložené soubory",
   "bulk.demo.control.copied": "Zkopírováno",
-  "bulk.privacy.summary": "Vložené odkazy se kontrolují na vašem zařízení. Požadavky na stažení nebo další náhledy se webům odesílají jen na váš pokyn. Odkazy se uloží do seznamu rozšíření jen po volbě „Přidat do seznamu“. Souhrny chyb neobsahují odkazy a neodesílají se automaticky."
+  "bulk.privacy.summary": "Vložené odkazy se kontrolují na vašem zařízení. Požadavky na stažení nebo další náhledy se webům odesílají jen na váš pokyn. Odkazy se uloží do seznamu rozšíření jen po volbě „Přidat do seznamu“. Souhrny chyb neobsahují odkazy a neodesílají se automaticky.",
+  "meta.demo.workshop.original": "Příklad · Zdrojové HTML",
+  "meta.demo.workshop.changed": "Příklad · Po JavaScriptu",
+  "meta.demo.workshop.short": "Počet znaků v názvu: 4, což je méně než doporučených 30. Zvažte výstižnější znění.",
+  "meta.demo.workshop.missing": "Nebyl deklarován žádný popis. Přidejte krátké shrnutí, které může čtenářům pomoci ve výsledcích vyhledávání.",
+  "meta.demo.workshop.noPicture": "Chybí adresa",
+  "meta.demo.workshop.comma": "Text není platný JSON.  ,} → }"
 }

@@ -61,8 +61,8 @@
   "demo.menu": "打开示例，在 Chrome 的扩展程序菜单中选择 {product}。点击图钉即可将图标固定到工具栏。",
   "demo.toolbar": "打开示例，然后点击 Chrome 工具栏上的 {product}。",
   "meta.demo.heading": "陶艺工坊",
-  "meta.demo.subtitle": "亲手做出你的第一只陶杯",
-  "meta.demo.description": "来 Mica 陶艺工坊，亲手捏出杯子的形状，挑选喜欢的釉色。我们提供陶泥，并用工坊的窑炉为你烧制杯子。",
+  "meta.demo.subtitle": "从揉泥到上釉，亲手做出你的第一只陶杯",
+  "meta.demo.description": "在 Mica Ceramics Studio，你可以亲手捏出第一只陶杯的形状，挑选喜欢的釉色。我们提供陶泥和工具，并用工作室的窑炉为你烧制杯子。",
   "meta.demo.alt": "一只蓝色陶杯和两个手工花瓶",
   "meta.demo.task": "在此标签页点击 Meta Description Checker 图标。在侧边栏找出缺失的描述和 JSON-LD 错误。",
   "meta.demo.apply": "应用修复",
@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "图片",
   "bulk.demo.control.skip": "跳过之前保存的文件",
   "bulk.demo.control.copied": "已复制",
-  "bulk.privacy.summary": "粘贴的链接只在本机检查。仅当你要求下载或加载更多预览时，扩展程序才会请求托管文件的网站。只有选择“添加到列表”才会将链接保存在扩展程序的列表中。错误摘要不含链接，也不会自动发送。"
+  "bulk.privacy.summary": "粘贴的链接只在本机检查。仅当你要求下载或加载更多预览时，扩展程序才会请求托管文件的网站。只有选择“添加到列表”才会将链接保存在扩展程序的列表中。错误摘要不含链接，也不会自动发送。",
+  "meta.demo.workshop.original": "练习页 · 原始 HTML",
+  "meta.demo.workshop.changed": "练习页 · JavaScript 运行后",
+  "meta.demo.workshop.short": "标题有 4 个字符，少于 30 个字符的建议长度。可考虑写得更具体一些。",
+  "meta.demo.workshop.missing": "未声明描述。请添加一段简短摘要，帮助读者在搜索结果中了解此页面。",
+  "meta.demo.workshop.noPicture": "缺失地址",
+  "meta.demo.workshop.comma": "这段文本不是有效的 JSON。  ,} → }"
 }

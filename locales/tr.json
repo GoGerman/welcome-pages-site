@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Görseller",
   "bulk.demo.control.skip": "Daha önce kaydedilen dosyaları atla",
   "bulk.demo.control.copied": "Kopyalandı",
-  "bulk.privacy.summary": "Yapıştırılan bağlantılar cihazınızda kontrol edilir. Dosyaları barındıran sitelere yalnızca indirme veya ek önizleme istediğinizde istek gönderilir. Bağlantıları uzantının listesine yalnızca “Listeye ekle” kaydeder. Hata özetleri bağlantı içermez ve otomatik olarak gönderilmez."
+  "bulk.privacy.summary": "Yapıştırılan bağlantılar cihazınızda kontrol edilir. Dosyaları barındıran sitelere yalnızca indirme veya ek önizleme istediğinizde istek gönderilir. Bağlantıları uzantının listesine yalnızca “Listeye ekle” kaydeder. Hata özetleri bağlantı içermez ve otomatik olarak gönderilmez.",
+  "meta.demo.workshop.original": "Örnek · Kaynak HTML",
+  "meta.demo.workshop.changed": "Örnek · JavaScript sonrası",
+  "meta.demo.workshop.short": "Başlık 4 karakter uzunluğunda; önerilen en az 30 karakterin altında. Daha açıklayıcı hâle getirmeyi düşünün.",
+  "meta.demo.workshop.missing": "Açıklama bildirilmemiş. Arama sonuçlarında okuyuculara yardımcı olabilecek kısa bir özet ekleyin.",
+  "meta.demo.workshop.noPicture": "Adres eksik",
+  "meta.demo.workshop.comma": "Metin geçerli bir JSON değil.  ,} → }"
 }

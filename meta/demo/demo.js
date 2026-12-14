@@ -41,6 +41,8 @@
     }
 
     document.body.dataset.state = fixed ? 'fixed' : 'initial';
+    byId('original-state').hidden = fixed;
+    byId('fixed-state').hidden = !fixed;
     byId('task').hidden = fixed;
     byId('error-path').hidden = fixed;
     byId('change-path').hidden = !fixed;
@@ -63,10 +65,37 @@
     render(document.body.dataset.state === 'fixed');
   }
 
+  // Reject nearby taps that Chrome may have adjusted onto a button or link.
+  let start;
+  function hit(point) {
+    // Chrome can round a fractional edge toward a tap. Check the actual CSS rectangle as well.
+    const target = document.elementFromPoint(point.clientX, point.clientY)?.closest('button, a, select, summary');
+    if (!target) return null;
+    const { left, right, top, bottom } = target.getBoundingClientRect();
+    return point.clientX >= left && point.clientX < right && point.clientY >= top && point.clientY < bottom ? target : null;
+  }
+  document.addEventListener('touchstart', event => {
+    start = event.touches.length === 1 ? hit(event.touches[0]) : null;
+  }, { capture: true, passive: true });
+  document.addEventListener('touchend', event => {
+    const target = event.target.closest('button, a, select, summary');
+    if (target && event.cancelable && (start !== target || event.changedTouches.length !== 1 || hit(event.changedTouches[0]) !== target)) {
+      event.preventDefault();
+    }
+    start = null;
+  }, { capture: true, passive: false });
+  document.addEventListener('touchcancel', () => { start = null; }, true);
+
   const apply = byId('apply-fixes');
   const reset = byId('reset-demo');
-  apply.addEventListener('click', () => render(true));
-  reset.addEventListener('click', () => render(false));
+  apply.addEventListener('click', event => {
+    render(true);
+    if (event.detail === 0) reset.focus({ preventScroll: true });
+  });
+  reset.addEventListener('click', event => {
+    render(false);
+    if (event.detail === 0) apply.focus({ preventScroll: true });
+  });
   window.addEventListener('welcome-language', translate);
   translate();
   byId('comparison').hidden = false;

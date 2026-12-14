@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Slike",
   "bulk.demo.control.skip": "Preskoči že shranjene datoteke",
   "bulk.demo.control.copied": "Kopirano",
-  "bulk.privacy.summary": "Prilepljene povezave se preverijo v vaši napravi. Spletna mesta z datotekami prejmejo zahteve za prenos ali dodatne predoglede samo na vašo željo. Povezave se na seznam razširitve shranijo le z možnostjo »Dodaj na seznam«. Povzetki napak ne vsebujejo povezav in se ne pošljejo samodejno."
+  "bulk.privacy.summary": "Prilepljene povezave se preverijo v vaši napravi. Spletna mesta z datotekami prejmejo zahteve za prenos ali dodatne predoglede samo na vašo željo. Povezave se na seznam razširitve shranijo le z možnostjo »Dodaj na seznam«. Povzetki napak ne vsebujejo povezav in se ne pošljejo samodejno.",
+  "meta.demo.workshop.original": "Primer · Izvorni HTML",
+  "meta.demo.workshop.changed": "Primer · Po JavaScriptu",
+  "meta.demo.workshop.short": "Število znakov v naslovu strani: 4, kar je manj od priporočenih 30. Razmislite o bolj opisnem naslovu.",
+  "meta.demo.workshop.missing": "Nobenega opisa niso navedli. Dodajte kratek povzetek, ki bi lahko bralcem pomagal pri iskanju.",
+  "meta.demo.workshop.noPicture": "Naslov manjka",
+  "meta.demo.workshop.comma": "Besedilo ni veljaven JSON.  ,} → }"
 }

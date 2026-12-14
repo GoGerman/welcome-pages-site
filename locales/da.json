@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Billeder",
   "bulk.demo.control.skip": "Spring tidligere gemte filer over",
   "bulk.demo.control.copied": "Kopieret",
-  "bulk.privacy.summary": "Indsatte links kontrolleres på din enhed. Der sendes kun forespørgsler til filernes websteder, når du beder om at downloade eller se flere forhåndsvisninger. Kun »Føj til liste« gemmer links på udvidelsens liste. Fejloversigter indeholder ingen links og sendes aldrig automatisk."
+  "bulk.privacy.summary": "Indsatte links kontrolleres på din enhed. Der sendes kun forespørgsler til filernes websteder, når du beder om at downloade eller se flere forhåndsvisninger. Kun »Føj til liste« gemmer links på udvidelsens liste. Fejloversigter indeholder ingen links og sendes aldrig automatisk.",
+  "meta.demo.workshop.original": "Eksempel · Kilde-HTML",
+  "meta.demo.workshop.changed": "Eksempel · Efter JavaScript",
+  "meta.demo.workshop.short": "Titlen har 4 tegn, hvilket er mindre end den vejledende længde på 30 tegn. Overvej at gøre den mere beskrivende.",
+  "meta.demo.workshop.missing": "Der blev ikke angivet nogen beskrivelse. Tilføj et kort resumé, der kan hjælpe læserne i søgeresultaterne.",
+  "meta.demo.workshop.noPicture": "Adresse mangler",
+  "meta.demo.workshop.comma": "Teksten er ikke gyldig JSON.  ,} → }"
 }

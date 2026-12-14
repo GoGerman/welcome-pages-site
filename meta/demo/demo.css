@@ -51,6 +51,7 @@ a {
   font-weight: 640;
   text-wrap: balance;
 }
+#example-state { color: var(--guide-accent); font-weight: 650; font-size: .9rem; margin-bottom: .6rem; }
 #instructions strong { color: var(--guide-accent); }
 .paths { margin-block: 1rem; padding-inline-start: 1.2rem; font-size: .96rem; line-height: 1.35; }
 .paths li { margin-block: .35rem; }
@@ -73,7 +74,6 @@ button {
   cursor: pointer;
 }
 #reset-demo { color: var(--guide-accent); background: var(--guide-surface); }
-button:enabled:hover, summary:hover { text-decoration: underline; text-underline-offset: 3px; }
 :is(button, a, summary, select):focus-visible { outline: 3px solid var(--guide-accent); outline-offset: 3px; }
 .note { font-size: .89rem; line-height: 1.4; }
 .studio { border-radius: 15px; background: #fff4e3; overflow: hidden; color: #3f2d21; }
@@ -105,6 +105,7 @@ summary {
   font-size: .94rem;
   cursor: pointer;
 }
+button:enabled:hover, summary:hover { text-decoration: underline; text-underline-offset: 3px; }
 #comparison h2 { margin-block: 4px 8px; font-size: .975rem; }
 .comparison-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
 pre {

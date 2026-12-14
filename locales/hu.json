@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Képek",
   "bulk.demo.control.skip": "Korábban mentett fájlok kihagyása",
   "bulk.demo.control.copied": "Másolva",
-  "bulk.privacy.summary": "A beillesztett linkek ellenőrzése az eszközén történik. A fájlokat tároló webhelyek csak az Ön kérésére kapnak letöltési vagy további előnézeti kérést. A linkeket csak a „Hozzáadás a listához” művelet menti a bővítmény listájára. A hibaösszesítők nem tartalmaznak linkeket, és a bővítmény nem küldi el őket automatikusan."
+  "bulk.privacy.summary": "A beillesztett linkek ellenőrzése az eszközén történik. A fájlokat tároló webhelyek csak az Ön kérésére kapnak letöltési vagy további előnézeti kérést. A linkeket csak a „Hozzáadás a listához” művelet menti a bővítmény listájára. A hibaösszesítők nem tartalmaznak linkeket, és a bővítmény nem küldi el őket automatikusan.",
+  "meta.demo.workshop.original": "Példa · Forrás-HTML",
+  "meta.demo.workshop.changed": "Példa · JavaScript után",
+  "meta.demo.workshop.short": "A cím 4 karakter hosszú, kevesebb az ajánlott 30 karakternél. Érdemes beszédesebbé tenni.",
+  "meta.demo.workshop.missing": "Nincs leírás. Adj meg egy rövid összefoglalót, amely segítheti az olvasókat a keresési találatok között.",
+  "meta.demo.workshop.noPicture": "Hiányzó cím",
+  "meta.demo.workshop.comma": "A szöveg nem érvényes JSON.  ,} → }"
 }

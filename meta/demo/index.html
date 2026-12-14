@@ -41,6 +41,7 @@
     <div class="hero">
       <div class="intro">
         <div role="status" aria-atomic="true" id="instructions">
+          <p id="example-state"><span id="original-state" data-i18n="meta.demo.workshop.original">Example · Original page</span><span id="fixed-state" data-i18n="meta.demo.workshop.changed" hidden>Example · Fixes applied</span></p>
           <p id="task" data-i18n="meta.demo.task">Click Meta Description Checker on this tab. In the side panel, find the missing description and the JSON-LD error.</p>
           <p id="rescan" data-i18n="meta.demo.rescan" hidden>Click the icon again on this tab or choose <strong data-i18n-part="refresh" data-i18n="meta.demo.refresh">Refresh report</strong>. Compare the changes in <strong data-i18n-part="overview" data-i18n="meta.demo.overview">Overview</strong>.</p>
         </div>
@@ -71,10 +72,10 @@
     <div class="fields">
       <h2 hidden id="changes" data-i18n="meta.demo.changes">Changes</h2>
       <dl>
-        <div><dt><code>title</code></dt><dd><bdi>Mica</bdi><bdi id="title-note" hidden></bdi></dd></div>
-        <div><dt><code>meta description</code></dt><dd><span data-i18n="meta.demo.missing">Not found</span><bdi id="description-note" hidden></bdi></dd></div>
-        <div><dt><code>og:image</code></dt><dd><span data-i18n="meta.demo.missing">Not found</span><bdi id="image-note" hidden></bdi></dd></div>
-        <div><dt><code>JSON-LD</code></dt><dd><span data-i18n="meta.demo.invalid">The text is not valid JSON.</span><bdi id="json-note" hidden></bdi></dd></div>
+        <div><dt><code>title</code></dt><dd><span><bdi>Mica</bdi> · <span data-i18n="meta.demo.workshop.short">“Mica” alone doesn’t tell people what the studio offers.</span></span><bdi id="title-note" hidden></bdi></dd></div>
+        <div><dt><code>meta description</code></dt><dd><span data-i18n="meta.demo.workshop.missing">The page has no description for a search snippet.</span><bdi id="description-note" hidden></bdi></dd></div>
+        <div><dt><code>og:image</code></dt><dd><span data-i18n="meta.demo.workshop.noPicture">There’s no picture to show with a shared link.</span><bdi id="image-note" hidden></bdi></dd></div>
+        <div><dt><code>JSON-LD</code></dt><dd><span data-i18n="meta.demo.workshop.comma">An extra comma before the closing brace breaks the object.</span><bdi id="json-note" hidden></bdi></dd></div>
       </dl>
       <details id="comparison" hidden>
         <summary id="compare" data-i18n="meta.demo.compare">Compare with source HTML</summary>

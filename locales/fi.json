@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Kuvat",
   "bulk.demo.control.skip": "Ohita aiemmin tallennetut tiedostot",
   "bulk.demo.control.copied": "Kopioitu",
-  "bulk.privacy.summary": "Liitetyt linkit tarkistetaan laitteellasi. Tiedostoja isännöiviin sivustoihin otetaan yhteyttä vain, kun pyydät latausta tai lisää esikatselukuvia. Vain ”Lisää luetteloon” tallentaa linkit laajennuksen luetteloon. Virheyhteenvedoissa ei ole linkkejä eikä niitä lähetetä automaattisesti."
+  "bulk.privacy.summary": "Liitetyt linkit tarkistetaan laitteellasi. Tiedostoja isännöiviin sivustoihin otetaan yhteyttä vain, kun pyydät latausta tai lisää esikatselukuvia. Vain ”Lisää luetteloon” tallentaa linkit laajennuksen luetteloon. Virheyhteenvedoissa ei ole linkkejä eikä niitä lähetetä automaattisesti.",
+  "meta.demo.workshop.original": "Esimerkki · Lähde-HTML",
+  "meta.demo.workshop.changed": "Esimerkki · JavaScriptin jälkeen",
+  "meta.demo.workshop.short": "Otsikon merkkimäärä on 4, mikä alittaa 30 merkin suosituksen. Harkitse kuvaavampaa otsikkoa.",
+  "meta.demo.workshop.missing": "Kuvausta ei ilmoitettu. Lisää lyhyt yhteenveto, joka voisi auttaa lukijoita etsimisessä.",
+  "meta.demo.workshop.noPicture": "Osoite puuttuu",
+  "meta.demo.workshop.comma": "Teksti ei ole kelvollista JSON:ia.  ,} → }"
 }

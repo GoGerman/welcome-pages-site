@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Afbeeldingen",
   "bulk.demo.control.skip": "Eerder opgeslagen bestanden overslaan",
   "bulk.demo.control.copied": "Gekopieerd",
-  "bulk.privacy.summary": "Geplakte links worden op je apparaat gecontroleerd. Alleen als je een download of extra voorbeelden aanvraagt, maakt de extensie contact met de sites die de bestanden aanbieden. Alleen ‘Toevoegen aan lijst’ slaat links op in de lijst van de extensie. Foutoverzichten bevatten geen links en worden nooit automatisch verzonden."
+  "bulk.privacy.summary": "Geplakte links worden op je apparaat gecontroleerd. Alleen als je een download of extra voorbeelden aanvraagt, maakt de extensie contact met de sites die de bestanden aanbieden. Alleen ‘Toevoegen aan lijst’ slaat links op in de lijst van de extensie. Foutoverzichten bevatten geen links en worden nooit automatisch verzonden.",
+  "meta.demo.workshop.original": "Voorbeeld · Bron-HTML",
+  "meta.demo.workshop.changed": "Voorbeeld · Na JavaScript",
+  "meta.demo.workshop.short": "De titel heeft 4 tekens, minder dan de aanbevolen 30 tekens. Overweeg een titel die meer over de pagina zegt.",
+  "meta.demo.workshop.missing": "Er is geen beschrijving aangegeven. Voeg een korte samenvatting toe die lezers in de zoekresultaten kan helpen.",
+  "meta.demo.workshop.noPicture": "Adres ontbreekt",
+  "meta.demo.workshop.comma": "De tekst is geen geldige JSON.  ,} → }"
 }

@@ -62,7 +62,7 @@
   "demo.toolbar": "Buksan ang halimbawa at i-click ang {product} sa toolbar ng Chrome.",
   "meta.demo.heading": "Pagawaan ng palayok",
   "meta.demo.subtitle": "Hugisin ang una mong tasa",
-  "meta.demo.description": "Sa Mica, huhubog ka ng tasa gamit ang iyong mga kamay at pipili ng kulay ng glaze. Kami ang magbibigay ng luwad at magluluto ng tasa sa hurno.",
+  "meta.demo.description": "Sa Mica, huhubog ka ng tasa at pipili ng kulay ng glaze. Kami ang magbibigay ng luwad at magluluto ng tasa sa hurno.",
   "meta.demo.alt": "Isang asul na tasa at dalawang plorerang gawa sa kamay",
   "meta.demo.task": "I-click ang icon ng Meta Description Checker sa tab na ito. Hanapin ang nawawalang paglalarawan at ang error sa JSON-LD sa panel sa gilid.",
   "meta.demo.apply": "Ilapat ang mga ayos",
@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Mga larawan",
   "bulk.demo.control.skip": "Laktawan ang mga file na na-save na dati",
   "bulk.demo.control.copied": "Nakopya na",
-  "bulk.privacy.summary": "Sinusuri ang mga ipinaskil na link sa iyong device. Nakikipag-ugnayan lang sa mga site na may hawak ng file kapag humiling ka ng pag-download o dagdag na preview. Sa “Idagdag sa listahan” lang nase-save ang mga link sa listahan ng extension. Walang link sa mga buod ng error at hindi awtomatikong ipinapadala ang mga ito."
+  "bulk.privacy.summary": "Sinusuri ang mga ipinaskil na link sa iyong device. Nakikipag-ugnayan lang sa mga site na may hawak ng file kapag humiling ka ng pag-download o dagdag na preview. Sa “Idagdag sa listahan” lang nase-save ang mga link sa listahan ng extension. Walang link sa mga buod ng error at hindi awtomatikong ipinapadala ang mga ito.",
+  "meta.demo.workshop.original": "Halimbawa · Orihinal na HTML",
+  "meta.demo.workshop.changed": "Halimbawa · Pagkatapos ng JavaScript",
+  "meta.demo.workshop.short": "May 4 character ang pamagat, kulang sa gabay na 30 character. Pag-isipang gawin itong mas detalyado.",
+  "meta.demo.workshop.missing": "Walang idineklarang paglalarawan. Magdagdag ng maikling buod na maaaring makatulong sa mga mambabasa sa paghahanap.",
+  "meta.demo.workshop.noPicture": "Walang address",
+  "meta.demo.workshop.comma": "Hindi wastong JSON ang teksto.  ,} → }"
 }

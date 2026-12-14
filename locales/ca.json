@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Imatges",
   "bulk.demo.control.skip": "Omet els fitxers ja desats",
   "bulk.demo.control.copied": "Copiat",
-  "bulk.privacy.summary": "Els enllaços enganxats es comproven al dispositiu. Només es contacta amb els llocs que allotgen els fitxers si demanes una baixada o més previsualitzacions. Només «Afegeix a la llista» desa els enllaços a la llista de l’extensió. Els resums d’errors no contenen enllaços ni s’envien automàticament."
+  "bulk.privacy.summary": "Els enllaços enganxats es comproven al dispositiu. Només es contacta amb els llocs que allotgen els fitxers si demanes una baixada o més previsualitzacions. Només «Afegeix a la llista» desa els enllaços a la llista de l’extensió. Els resums d’errors no contenen enllaços ni s’envien automàticament.",
+  "meta.demo.workshop.original": "Exemple · HTML d’origen",
+  "meta.demo.workshop.changed": "Exemple · Després de JavaScript",
+  "meta.demo.workshop.short": "El títol té 4 caràcters, menys que la referència de 30 caràcters. Valora fer-lo més descriptiu.",
+  "meta.demo.workshop.missing": "No s’ha declarat cap descripció. Afegeix un resum breu que pugui ajudar els lectors als resultats de cerca.",
+  "meta.demo.workshop.noPicture": "Manca l'adreça",
+  "meta.demo.workshop.comma": "El text no és JSON vàlid.  ,} → }"
 }

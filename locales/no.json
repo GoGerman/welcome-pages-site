@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Bilder",
   "bulk.demo.control.skip": "Hopp over filer som er lagret tidligere",
   "bulk.demo.control.copied": "Kopiert",
-  "bulk.privacy.summary": "Lenkene du limer inn, kontrolleres på enheten din. Nettstedene som har filene, kontaktes bare hvis du ber om en nedlasting eller flere forhåndsvisninger. Bare «Legg til i listen» lagrer lenker i listen til utvidelsen. Feilsammendrag inneholder ingen lenker og sendes aldri automatisk."
+  "bulk.privacy.summary": "Lenkene du limer inn, kontrolleres på enheten din. Nettstedene som har filene, kontaktes bare hvis du ber om en nedlasting eller flere forhåndsvisninger. Bare «Legg til i listen» lagrer lenker i listen til utvidelsen. Feilsammendrag inneholder ingen lenker og sendes aldri automatisk.",
+  "meta.demo.workshop.original": "Eksempel · Kilde-HTML",
+  "meta.demo.workshop.changed": "Eksempel · Etter JavaScript",
+  "meta.demo.workshop.short": "Tittelen har 4 tegn, under den anbefalte lengden på 30 tegn. Vurder å gjøre den mer beskrivende.",
+  "meta.demo.workshop.missing": "Ingen beskrivelse er deklarert. Legg til et kort sammendrag som kan hjelpe lesere i søkeresultatene.",
+  "meta.demo.workshop.noPicture": "Adresse mangler",
+  "meta.demo.workshop.comma": "Teksten er ikke gyldig JSON.  ,} → }"
 }

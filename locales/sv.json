@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Bilder",
   "bulk.demo.control.skip": "Hoppa över tidigare sparade filer",
   "bulk.demo.control.copied": "Kopierat",
-  "bulk.privacy.summary": "Inklistrade länkar kontrolleras på din enhet. Webbplatserna där filerna finns kontaktas bara när du begär en nedladdning eller fler förhandsvisningar. Bara ”Lägg till i listan” sparar länkar i tilläggets lista. Felsammanfattningar innehåller inga länkar och skickas aldrig automatiskt."
+  "bulk.privacy.summary": "Inklistrade länkar kontrolleras på din enhet. Webbplatserna där filerna finns kontaktas bara när du begär en nedladdning eller fler förhandsvisningar. Bara ”Lägg till i listan” sparar länkar i tilläggets lista. Felsammanfattningar innehåller inga länkar och skickas aldrig automatiskt.",
+  "meta.demo.workshop.original": "Exempel · Käll-HTML",
+  "meta.demo.workshop.changed": "Exempel · Efter JavaScript",
+  "meta.demo.workshop.short": "Titeln har 4 tecken, färre än riktvärdet på 30 tecken. Överväg att göra den mer beskrivande.",
+  "meta.demo.workshop.missing": "Ingen beskrivning har deklarerats. Lägg till en kort sammanfattning som kan hjälpa läsare i sökresultaten.",
+  "meta.demo.workshop.noPicture": "Adress saknas",
+  "meta.demo.workshop.comma": "Texten är inte giltig JSON.  ,} → }"
 }

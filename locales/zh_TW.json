@@ -61,8 +61,8 @@
   "demo.menu": "開啟範例，從 Chrome 的擴充功能選單中選取 {product}。按一下圖釘即可將圖示固定在工具列上。",
   "demo.toolbar": "開啟範例，然後按一下 Chrome 工具列上的 {product}。",
   "meta.demo.heading": "陶藝工作坊",
-  "meta.demo.subtitle": "親手做出你的第一個陶杯",
-  "meta.demo.description": "來 Mica 陶藝工作坊，親手捏出杯子的形狀，挑選喜歡的釉色。我們提供陶土，並在工作坊的窯裡為你燒製杯子。",
+  "meta.demo.subtitle": "從揉土到上釉，親手做出你的第一只陶杯",
+  "meta.demo.description": "在 Mica Ceramics Studio，你可以親手捏出第一只陶杯的形狀，挑選喜歡的釉色。我們提供陶土與工具，並在工作坊的窯裡為你燒製杯子。",
   "meta.demo.alt": "一個藍色陶杯和兩個手作花瓶",
   "meta.demo.task": "在這個分頁點選 Meta Description Checker 圖示。在側邊面板找出缺少的說明和 JSON-LD 錯誤。",
   "meta.demo.apply": "套用修正",
@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "圖片",
   "bulk.demo.control.skip": "略過先前儲存的檔案",
   "bulk.demo.control.copied": "已複製",
-  "bulk.privacy.summary": "貼上的連結只會在裝置上檢查。只有在你要求下載或載入更多預覽時，擴充功能才會向存放檔案的網站發出要求。選取「加入清單」才會將連結儲存到擴充功能的清單中。錯誤摘要不含連結，也不會自動傳送。"
+  "bulk.privacy.summary": "貼上的連結只會在裝置上檢查。只有在你要求下載或載入更多預覽時，擴充功能才會向存放檔案的網站發出要求。選取「加入清單」才會將連結儲存到擴充功能的清單中。錯誤摘要不含連結，也不會自動傳送。",
+  "meta.demo.workshop.original": "練習頁 · 原始 HTML",
+  "meta.demo.workshop.changed": "練習頁 · JavaScript 執行後",
+  "meta.demo.workshop.short": "標題有 4 個字元，少於建議的 30 個字元。可考慮寫得更具體一些。",
+  "meta.demo.workshop.missing": "未宣告描述。請加入簡短摘要，幫助讀者在搜尋結果中了解此頁面。",
+  "meta.demo.workshop.noPicture": "缺少位址",
+  "meta.demo.workshop.comma": "這段文字不是有效的 JSON。  ,} → }"
 }

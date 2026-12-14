@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Images",
   "bulk.demo.control.skip": "Skip previously saved files",
   "bulk.demo.control.copied": "Copied",
-  "bulk.privacy.summary": "Pasted links are checked locally. Downloads and extra previews contact the hosting sites only on request. Only “Add to list” saves links to the extension’s list. Error summaries contain no links and are never sent automatically."
+  "bulk.privacy.summary": "Pasted links are checked locally. Downloads and extra previews contact the hosting sites only on request. Only “Add to list” saves links to the extension’s list. Error summaries contain no links and are never sent automatically.",
+  "meta.demo.workshop.original": "Example · Original page",
+  "meta.demo.workshop.changed": "Example · Fixes applied",
+  "meta.demo.workshop.short": "“Mica” alone doesn’t tell people what the studio offers.",
+  "meta.demo.workshop.missing": "The page has no description for a search snippet.",
+  "meta.demo.workshop.noPicture": "There’s no picture to show with a shared link.",
+  "meta.demo.workshop.comma": "An extra comma before the closing brace breaks the object."
 }

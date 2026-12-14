@@ -61,8 +61,8 @@
   "demo.menu": "サンプルを開き、Chrome の拡張機能メニューから {product} を選びます。ピンを押すとツールバーに固定できます。",
   "demo.toolbar": "サンプルを開き、Chrome のツールバーで {product} をクリックします。",
   "meta.demo.heading": "陶芸工房",
-  "meta.demo.subtitle": "初めてのカップ作り",
-  "meta.demo.description": "Mica では手びねりでカップを作り、好きな釉薬を選べます。粘土はこちらで用意し、工房の窯で焼き上げます。",
+  "meta.demo.subtitle": "手びねりで自分だけの初めてのカップ作り",
+  "meta.demo.description": "Mica Ceramics Studio では手びねりでカップを作り、好きな釉薬を選べます。粘土も道具もこちらで用意し、工房の窯で焼き上げます。",
   "meta.demo.alt": "青いカップと手作りの花瓶が二つ",
   "meta.demo.task": "このタブで Meta Description Checker のアイコンをクリックします。サイドパネルで説明文の欠落と JSON-LD のエラーを確認してください。",
   "meta.demo.apply": "修正を適用",
@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "画像",
   "bulk.demo.control.skip": "保存済みのファイルをスキップ",
   "bulk.demo.control.copied": "コピーしました",
-  "bulk.privacy.summary": "貼り付けたリンクは端末上で確認します。ファイルの配信元へリクエストを送るのは、ダウンロードや追加のプレビューを指定したときだけです。「リストに追加」を選んだときだけ、拡張機能のリストにリンクを保存します。エラーの概要にリンクは含まれず、自動送信もされません。"
+  "bulk.privacy.summary": "貼り付けたリンクは端末上で確認します。ファイルの配信元へリクエストを送るのは、ダウンロードや追加のプレビューを指定したときだけです。「リストに追加」を選んだときだけ、拡張機能のリストにリンクを保存します。エラーの概要にリンクは含まれず、自動送信もされません。",
+  "meta.demo.workshop.original": "練習用ページ · ソースHTML",
+  "meta.demo.workshop.changed": "練習用ページ · JavaScript実行後",
+  "meta.demo.workshop.short": "タイトルは4文字で、推奨の30文字に届いていません。内容がより伝わるタイトルにすることを検討してください。",
+  "meta.demo.workshop.missing": "説明が宣言されていません。検索結果で読者の役に立つ短い要約を追加してください。",
+  "meta.demo.workshop.noPicture": "アドレスなし",
+  "meta.demo.workshop.comma": "テキストは有効なJSONではありません。  ,} → }"
 }

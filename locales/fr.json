@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Images",
   "bulk.demo.control.skip": "Ignorer les fichiers déjà enregistrés",
   "bulk.demo.control.copied": "Copié",
-  "bulk.privacy.summary": "Les liens collés sont vérifiés sur votre appareil. Les sites qui hébergent les fichiers sont contactés uniquement si vous demandez un téléchargement ou des aperçus supplémentaires. Seule l’action « Ajouter à la liste » enregistre les liens dans la liste de l’extension. Les résumés d’erreurs ne contiennent aucun lien et ne sont jamais envoyés automatiquement."
+  "bulk.privacy.summary": "Les liens collés sont vérifiés sur votre appareil. Les sites qui hébergent les fichiers sont contactés uniquement si vous demandez un téléchargement ou des aperçus supplémentaires. Seule l’action « Ajouter à la liste » enregistre les liens dans la liste de l’extension. Les résumés d’erreurs ne contiennent aucun lien et ne sont jamais envoyés automatiquement.",
+  "meta.demo.workshop.original": "Exemple · HTML source",
+  "meta.demo.workshop.changed": "Exemple · Après JavaScript",
+  "meta.demo.workshop.short": "Le titre compte 4 caractères, moins que le repère de 30 caractères. Envisagez de le rendre plus descriptif.",
+  "meta.demo.workshop.missing": "Aucune description n'a été déclarée. Ajoutez un bref résumé qui pourrait aider les lecteurs à la recherche.",
+  "meta.demo.workshop.noPicture": "Adresse manquante",
+  "meta.demo.workshop.comma": "Le texte n’est pas du JSON valide.  ,} → }"
 }

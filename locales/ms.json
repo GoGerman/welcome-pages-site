@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Imej",
   "bulk.demo.control.skip": "Langkau fail yang pernah disimpan",
   "bulk.demo.control.copied": "Disalin",
-  "bulk.privacy.summary": "Pautan yang ditampal disemak pada peranti anda. Laman yang mengehos fail hanya dihubungi jika anda meminta muat turun atau pratonton tambahan. Hanya “Tambah pada senarai” menyimpan pautan dalam senarai sambungan. Ringkasan ralat tidak mengandungi pautan dan tidak dihantar secara automatik."
+  "bulk.privacy.summary": "Pautan yang ditampal disemak pada peranti anda. Laman yang mengehos fail hanya dihubungi jika anda meminta muat turun atau pratonton tambahan. Hanya “Tambah pada senarai” menyimpan pautan dalam senarai sambungan. Ringkasan ralat tidak mengandungi pautan dan tidak dihantar secara automatik.",
+  "meta.demo.workshop.original": "Contoh · HTML sumber",
+  "meta.demo.workshop.changed": "Contoh · Selepas JavaScript",
+  "meta.demo.workshop.short": "Tajuk mempunyai 4 aksara, kurang daripada panjang disyorkan 30 aksara. Pertimbangkan untuk menjadikannya lebih deskriptif.",
+  "meta.demo.workshop.missing": "Tiada deskripsi dinyatakan. Tambah ringkasan pendek yang boleh membantu pembaca dalam hasil carian.",
+  "meta.demo.workshop.noPicture": "Alamat yang hilang",
+  "meta.demo.workshop.comma": "Teks ini bukan JSON yang sah.  ,} → }"
 }

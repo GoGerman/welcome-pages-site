@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Attēli",
   "bulk.demo.control.skip": "Izlaist jau saglabātos failus",
   "bulk.demo.control.copied": "Nokopēts",
-  "bulk.privacy.summary": "Ielīmētās saites tiek pārbaudītas jūsu ierīcē. Pieprasījumi lejupielādei un papildu priekšskatījumiem tiek nosūtīti vietnēm, kurās atrodas faili, tikai pēc jūsu pieprasījuma. Saites tiek saglabātas paplašinājuma sarakstā tikai ar “Pievienot sarakstam”. Kļūdu kopsavilkumos nav saišu, un tie netiek nosūtīti automātiski."
+  "bulk.privacy.summary": "Ielīmētās saites tiek pārbaudītas jūsu ierīcē. Pieprasījumi lejupielādei un papildu priekšskatījumiem tiek nosūtīti vietnēm, kurās atrodas faili, tikai pēc jūsu pieprasījuma. Saites tiek saglabātas paplašinājuma sarakstā tikai ar “Pievienot sarakstam”. Kļūdu kopsavilkumos nav saišu, un tie netiek nosūtīti automātiski.",
+  "meta.demo.workshop.original": "Piemērs · Avota HTML",
+  "meta.demo.workshop.changed": "Piemērs · Pēc JavaScript",
+  "meta.demo.workshop.short": "Nosaukuma rakstzīmju skaits: 4, kas ir mazāk par ieteicamo 30 rakstzīmju garumu. Apsveriet iespēju padarīt to aprakstošāku.",
+  "meta.demo.workshop.missing": "Apraksts nav deklarēts. Pievienojiet īsu kopsavilkumu, kas varētu palīdzēt lasītājiem meklēšanas rezultātos.",
+  "meta.demo.workshop.noPicture": "Nav adreses",
+  "meta.demo.workshop.comma": "Teksts nav derīgs JSON.  ,} → }"
 }

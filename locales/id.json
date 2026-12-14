@@ -62,7 +62,7 @@
   "demo.toolbar": "Buka contoh, lalu klik {product} di bilah alat Chrome.",
   "meta.demo.heading": "Studio keramik",
   "meta.demo.subtitle": "Bentuk cangkir pertama Anda",
-  "meta.demo.description": "Di Mica, Anda membentuk cangkir dengan tangan dan memilih glasirnya. Kami menyediakan tanah liat dan membakar karya Anda di tungku kami.",
+  "meta.demo.description": "Di Mica, Anda membentuk cangkir dan memilih glasirnya. Kami menyediakan tanah liat dan membakar karya Anda di tungku kami.",
   "meta.demo.alt": "Sebuah cangkir biru dan dua vas buatan tangan",
   "meta.demo.task": "Klik ikon Meta Description Checker di tab ini. Di panel samping, cari deskripsi yang hilang dan kesalahan JSON-LD.",
   "meta.demo.apply": "Terapkan perbaikan",
@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Gambar",
   "bulk.demo.control.skip": "Lewati file yang sudah disimpan",
   "bulk.demo.control.copied": "Disalin",
-  "bulk.privacy.summary": "Tautan yang ditempel diperiksa di perangkat Anda. Situs penyedia berkas hanya dihubungi jika Anda meminta unduhan atau pratinjau tambahan. Hanya “Tambahkan ke daftar” yang menyimpan tautan ke daftar ekstensi. Ringkasan kesalahan tidak memuat tautan dan tidak dikirim secara otomatis."
+  "bulk.privacy.summary": "Tautan yang ditempel diperiksa di perangkat Anda. Situs penyedia berkas hanya dihubungi jika Anda meminta unduhan atau pratinjau tambahan. Hanya “Tambahkan ke daftar” yang menyimpan tautan ke daftar ekstensi. Ringkasan kesalahan tidak memuat tautan dan tidak dikirim secara otomatis.",
+  "meta.demo.workshop.original": "Contoh · HTML sumber",
+  "meta.demo.workshop.changed": "Contoh · Setelah JavaScript",
+  "meta.demo.workshop.short": "Judul memiliki 4 karakter, kurang dari panjang yang disarankan, yaitu 30 karakter. Pertimbangkan untuk membuatnya lebih deskriptif.",
+  "meta.demo.workshop.missing": "Tidak ada deskripsi yang dinyatakan. Tambahkan ringkasan singkat yang dapat membantu pembaca di hasil penelusuran.",
+  "meta.demo.workshop.noPicture": "Alamat yang hilang",
+  "meta.demo.workshop.comma": "Teks ini bukan JSON yang valid.  ,} → }"
 }

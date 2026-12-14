@@ -61,7 +61,7 @@
   "demo.menu": "Fungua mfano, kisha uchague {product} kwenye menyu ya Viendelezi vya Chrome. Tumia pini kubakiza aikoni kwenye upau wa vidhibiti.",
   "demo.toolbar": "Fungua mfano, kisha ubofye {product} kwenye upau wa vidhibiti wa Chrome.",
   "meta.demo.heading": "Warsha ya ufinyanzi",
-  "meta.demo.subtitle": "Finyanga kikombe chako cha kwanza",
+  "meta.demo.subtitle": "Finyanga kikombe chako",
   "meta.demo.description": "Katika warsha ya Mica utafinyanga kikombe kwa mikono na kuchagua rangi ya mng’ao. Tunakupa udongo na kuoka kikombe katika tanuru letu.",
   "meta.demo.alt": "Kikombe cha buluu na vichungu viwili vya maua vilivyotengenezwa kwa mikono",
   "meta.demo.task": "Bofya aikoni ya Meta Description Checker kwenye kichupo hiki. Tafuta maelezo yanayokosekana na hitilafu ya JSON-LD kwenye kidirisha cha pembeni.",
@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Picha",
   "bulk.demo.control.skip": "Ruka faili zilizohifadhiwa awali",
   "bulk.demo.control.copied": "Imenakiliwa",
-  "bulk.privacy.summary": "Viungo unavyobandika hukaguliwa kwenye kifaa chako. Tovuti zenye faili huwasiliana na kiendelezi tu unapoomba kupakua au kuona hakikisho zaidi. Ni “Ongeza kwenye orodha” pekee inayohifadhi viungo kwenye orodha ya kiendelezi. Muhtasari wa hitilafu hauna viungo na hautumwi kiotomatiki."
+  "bulk.privacy.summary": "Viungo unavyobandika hukaguliwa kwenye kifaa chako. Tovuti zenye faili huwasiliana na kiendelezi tu unapoomba kupakua au kuona hakikisho zaidi. Ni “Ongeza kwenye orodha” pekee inayohifadhi viungo kwenye orodha ya kiendelezi. Muhtasari wa hitilafu hauna viungo na hautumwi kiotomatiki.",
+  "meta.demo.workshop.original": "Mfano · HTML chanzo",
+  "meta.demo.workshop.changed": "Mfano · Baada ya JavaScript",
+  "meta.demo.workshop.short": "Kichwa kina vibambo 4, chini ya kiwango kinachopendekezwa cha vibambo 30. Fikiria kukifanya kieleze zaidi.",
+  "meta.demo.workshop.missing": "Hakuna maelezo yaliyotolewa. Ongeza muhtasari mfupi unaoweza kuwasaidia wasomaji katika matokeo ya utafutaji.",
+  "meta.demo.workshop.noPicture": "Anwani haipo",
+  "meta.demo.workshop.comma": "Maandishi haya si JSON halali.  ,} → }"
 }

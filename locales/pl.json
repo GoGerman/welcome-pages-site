@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Obrazy",
   "bulk.demo.control.skip": "Pomijaj wcześniej zapisane pliki",
   "bulk.demo.control.copied": "Skopiowano",
-  "bulk.privacy.summary": "Wklejone linki są sprawdzane na urządzeniu. Witryny przechowujące pliki otrzymują żądania pobrania lub dodatkowego podglądu tylko na Twoje polecenie. Linki trafiają na listę rozszerzenia tylko po wybraniu „Dodaj do listy”. Podsumowania błędów nie zawierają linków i nie są wysyłane automatycznie."
+  "bulk.privacy.summary": "Wklejone linki są sprawdzane na urządzeniu. Witryny przechowujące pliki otrzymują żądania pobrania lub dodatkowego podglądu tylko na Twoje polecenie. Linki trafiają na listę rozszerzenia tylko po wybraniu „Dodaj do listy”. Podsumowania błędów nie zawierają linków i nie są wysyłane automatycznie.",
+  "meta.demo.workshop.original": "Przykład · Źródłowy HTML",
+  "meta.demo.workshop.changed": "Przykład · Po JavaScripcie",
+  "meta.demo.workshop.short": "Liczba znaków w tytule: 4, czyli mniej niż zalecane 30. Rozważ bardziej opisowy tytuł.",
+  "meta.demo.workshop.missing": "Opis nie został zadeklarowany. Dodaj krótkie podsumowanie, które może pomóc czytelnikom w wynikach wyszukiwania.",
+  "meta.demo.workshop.noPicture": "Brak adresu",
+  "meta.demo.workshop.comma": "Tekst nie jest prawidłowym kodem JSON.  ,} → }"
 }

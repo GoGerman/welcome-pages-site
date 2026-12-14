@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Pildid",
   "bulk.demo.control.skip": "Jäta varem salvestatud failid vahele",
   "bulk.demo.control.copied": "Kopeeritud",
-  "bulk.privacy.summary": "Kleebitud linke kontrollitakse teie seadmes. Failide allalaadimiseks või täiendavate eelvaadete kuvamiseks võetakse saitidega ühendust ainult teie soovil. Lingid lisatakse laienduse loendisse ainult valikuga „Lisa loendisse“. Vigade kokkuvõtted ei sisalda linke ja neid ei saadeta automaatselt."
+  "bulk.privacy.summary": "Kleebitud linke kontrollitakse teie seadmes. Failide allalaadimiseks või täiendavate eelvaadete kuvamiseks võetakse saitidega ühendust ainult teie soovil. Lingid lisatakse laienduse loendisse ainult valikuga „Lisa loendisse“. Vigade kokkuvõtted ei sisalda linke ja neid ei saadeta automaatselt.",
+  "meta.demo.workshop.original": "Näide · Lähte-HTML",
+  "meta.demo.workshop.changed": "Näide · Pärast JavaScripti",
+  "meta.demo.workshop.short": "Pealkirjas on tähemärke 4, soovituslik miinimum on 30. Kaalu selle kirjeldavamaks muutmist.",
+  "meta.demo.workshop.missing": "Kirjeldust ei ole deklareeritud. Lisa lühike kokkuvõte, mis aitaks lugejaid otsingutulemustes.",
+  "meta.demo.workshop.noPicture": "Aadress puudub",
+  "meta.demo.workshop.comma": "Tekst ei ole kehtiv JSON.  ,} → }"
 }

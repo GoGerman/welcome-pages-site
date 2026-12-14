@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Paveikslai",
   "bulk.demo.control.skip": "Praleisti jau įrašytus failus",
   "bulk.demo.control.copied": "Nukopijuota",
-  "bulk.privacy.summary": "Įklijuotos nuorodos tikrinamos jūsų įrenginyje. Į failus talpinančias svetaines kreipiamasi tik jums paprašius atsisiųsti failus ar rodyti papildomas peržiūras. Nuorodos į plėtinio sąrašą įrašomos tik pasirinkus „Įtraukti į sąrašą“. Klaidų suvestinėse nėra nuorodų ir jos nesiunčiamos automatiškai."
+  "bulk.privacy.summary": "Įklijuotos nuorodos tikrinamos jūsų įrenginyje. Į failus talpinančias svetaines kreipiamasi tik jums paprašius atsisiųsti failus ar rodyti papildomas peržiūras. Nuorodos į plėtinio sąrašą įrašomos tik pasirinkus „Įtraukti į sąrašą“. Klaidų suvestinėse nėra nuorodų ir jos nesiunčiamos automatiškai.",
+  "meta.demo.workshop.original": "Pavyzdys · Šaltinio HTML",
+  "meta.demo.workshop.changed": "Pavyzdys · Po JavaScript",
+  "meta.demo.workshop.short": "Pavadinimo simbolių skaičius (4) nesiekia rekomenduojamos 30 simbolių ribos. Apsvarstykite, ar nepadaryti jo informatyvesnio.",
+  "meta.demo.workshop.missing": "Aprašas nedeklaruotas. Pridėkite trumpą santrauką, kuri galėtų padėti skaitytojams paieškos rezultatuose.",
+  "meta.demo.workshop.noPicture": "Nėra adreso",
+  "meta.demo.workshop.comma": "Tekstas nėra tinkamas JSON.  ,} → }"
 }

@@ -107,5 +107,11 @@
   "bulk.demo.control.images": "Imagini",
   "bulk.demo.control.skip": "Omite fișierele salvate anterior",
   "bulk.demo.control.copied": "Copiat",
-  "bulk.privacy.summary": "Linkurile lipite sunt verificate pe dispozitiv. Site-urile care găzduiesc fișierele sunt contactate doar când ceri o descărcare sau previzualizări suplimentare. Linkurile sunt salvate în lista extensiei doar prin „Adaugă în listă”. Rezumatele erorilor nu conțin linkuri și nu sunt trimise automat."
+  "bulk.privacy.summary": "Linkurile lipite sunt verificate pe dispozitiv. Site-urile care găzduiesc fișierele sunt contactate doar când ceri o descărcare sau previzualizări suplimentare. Linkurile sunt salvate în lista extensiei doar prin „Adaugă în listă”. Rezumatele erorilor nu conțin linkuri și nu sunt trimise automat.",
+  "meta.demo.workshop.original": "Exemplu · HTML sursă",
+  "meta.demo.workshop.changed": "Exemplu · După JavaScript",
+  "meta.demo.workshop.short": "Caractere în titlu: 4, sub lungimea recomandată (30). Ia în considerare un titlu mai descriptiv.",
+  "meta.demo.workshop.missing": "Nu a fost declarată nicio descriere. Adaugă un scurt rezumat care i-ar putea ajuta pe cititori în rezultatele căutării.",
+  "meta.demo.workshop.noPicture": "Adresa lipsă",
+  "meta.demo.workshop.comma": "Textul nu este JSON valid.  ,} → }"
 }
