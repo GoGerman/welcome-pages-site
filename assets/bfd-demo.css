@@ -13,7 +13,7 @@
 
 * { box-sizing: border-box; }
 body {
-  width: min(1160px, 92%);
+  width: min(1320px, 94%);
   margin-inline: auto;
   margin-block: 1rem 3rem;
   overflow-wrap: anywhere;
@@ -128,6 +128,22 @@ section { margin-block-start: 1.5rem; }
 }
 .pictures img { display: block; width: 100%; height: auto; }
 .pictures span { display: block; padding: .55rem .8rem .68rem; }
+/* The extension's window is 800 px wide. It opens under the toolbar icon and covers the right
+   side of the page, so on a wide screen the steps stand in a column to its left and stay readable
+   while the window is open. The column narrows with the browser window to keep clear of it. */
+@media (min-width: 80em) {
+  .practice {
+    display: grid;
+    grid-template-columns: minmax(0, min(20rem, 100vw - 62rem)) minmax(0, 1fr);
+    gap: 0 1.75rem;
+    align-items: start;
+  }
+  .instructions { grid-template-columns: minmax(0, 1fr); padding-inline: 1.25rem 1.5rem; }
+  .files > section:first-child { margin-block-start: 0; }
+  /* Five files in a row, as before, in the narrower space beside the steps. */
+  .grid { column-gap: .75rem; }
+  .documents a { padding-inline: .6rem; gap: .5rem; font-size: .875rem; }
+}
 @media (max-width: 64em) {
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .instructions { grid-template-columns: 1fr; }
