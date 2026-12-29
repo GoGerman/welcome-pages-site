@@ -142,6 +142,9 @@ iframe {
   display: block;
 }
 
+/* PDF Downloader also asks for an optional site domain and contact email. */
+body[data-project="bulk"] iframe { height: 940px; }
+
 .direct {
   justify-content: center;
   flex-wrap: wrap;
@@ -179,6 +182,7 @@ footer a { color: var(--text); font-size: .8125rem; }
   .note { font-size: .8125rem; }
   .survey { width: calc(100% + 32px); gap: 2px; }
   iframe { height: 660px; }
+  body[data-project="bulk"] iframe { height: 1000px; }
   footer { padding-block: 8px 22px; }
 }
 
@@ -189,6 +193,7 @@ footer a { color: var(--text); font-size: .8125rem; }
   .language svg { width: 16px; height: 16px; }
   .illustration { width: 146px; }
   iframe { height: 716px; }
+  body[data-project="bulk"] iframe { height: 1060px; }
 }
 
 @media (max-width: 355px) {
