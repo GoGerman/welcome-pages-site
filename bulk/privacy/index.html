@@ -59,9 +59,22 @@
         <section>
           <h2>Feedback after removal</h2>
           <p>Starting with version 0.2.1, Chrome opens <code>https://welcomeplugin.com/bulk/uninstall/</code> after removal. The address is the same for everyone. The extension does not add a user ID, the sites you visit, your list of downloads or your files to it. You can close the tab without answering.</p>
-          <p>The feedback page embeds Google Forms and has no analytics of its own. Loading the form or opening its direct link sends ordinary web requests to Google. You can submit feedback without signing in. Only the reason for removal is required.</p>
-          <p>You can include a site’s public domain, such as example.com, to help us investigate the issue. Please leave out private links, file names and other personal details. If you provide your email address, we will use it only to contact you about your feedback.</p>
-          <p>The extension does not supply the domain or your email address. When you submit the form, Google Forms stores your message, any optional details you include and the submission time for us to review. Other respondents cannot view your answer. See <a href="https://policies.google.com/privacy" rel="noreferrer">Google’s Privacy Policy</a> for information about how Google handles requests.</p>
+          <p>When you press a reason, the page sends it at once. You can then add the name of a site where something did not work, or a few words. Both are optional. From a pasted address the page keeps only the site’s name, for example library.example.edu, not the address of the page. Please leave out names, emails and other personal details.</p>
+          <p>Until December 30, 2026 this page used Google Forms, which also accepted an optional email address. We use those addresses only to contact their authors about the feedback.</p>
+        </section>
+        <section>
+          <h2>“Report this site”</h2>
+          <p>From version 0.3.3, “Report this site” in the extension’s window opens <code>https://welcomeplugin.com/bulk/report/</code> with the name of the site you were on already filled in. The name stands after “#” in the address, so it does not reach our host with the request for the page. Nothing is sent until you press “Send” there. The extension itself sends nothing.</p>
+        </section>
+        <section>
+          <h2>Optional question in the guide</h2>
+          <p>The guide shows one optional question about what would be useful to you. We keep one record for a view of the page in which half of the question was on your screen for a second or you sent an answer: the option you chose, whether the question had been in view and how many tries it took to send. If your browser sends Do Not Track or Global Privacy Control, views are not counted. This tab remembers that you answered until you close it.</p>
+        </section>
+        <section>
+          <h2>Where these answers are kept</h2>
+          <p>Reasons, site names and answers to the question go to a private Google Sheet of the developer through Google Apps Script. With each of them we keep the language of the page and the week. We do not ask for your name or email, and we do not store the extension ID, your files or your IP address with an answer. Other visitors cannot see it.</p>
+          <p>A random number created for that view of the page lets a corrected answer replace the first one. It is not kept in your browser and does not identify you, so we cannot find or delete a single answer later. We use the answers only to fix and improve the extension and delete them after 12 months.</p>
+          <p>Sending an answer makes an ordinary web request to Google, which receives your IP address. See <a href="https://policies.google.com/privacy" rel="noreferrer">Google’s Privacy Policy</a>.</p>
         </section>
         <section>
           <h2>Limited Use</h2>

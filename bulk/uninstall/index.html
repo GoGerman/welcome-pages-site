@@ -5,43 +5,91 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex, nofollow">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src https://docs.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title data-ru="Отзыв о расширении · PDF Downloader">Extension feedback · PDF Downloader</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-i18n="bulk.uninstall.title">Why did you remove the extension?</title>
   <link rel="icon" href="../../assets/uninstall-bulk-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/uninstall.css?v=1c8a9b91e0">
-  <script src="../../assets/uninstall.js" defer></script>
+  <link rel="stylesheet" href="../../assets/bulk-picker.css">
+  <link rel="stylesheet" href="../../assets/bulk-feedback.css">
+  <script src="../../assets/bulk-picker.js" type="module"></script>
+  <script src="../../assets/bulk-uninstall.js" type="module"></script>
 </head>
-<body data-project="bulk">
-  <header>
-    <div class="brand" lang="en">
-      <img src="../../assets/uninstall-bulk-logo.svg" width="36" height="36" alt="">
-      <span>PDF Downloader</span>
-    </div>
-    <a class="language" href="?lang=ru" hreflang="ru" lang="ru" hidden>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-        <circle cx="12" cy="12" r="9.25"/>
-        <ellipse cx="12" cy="12" rx="4" ry="9.25"/>
-        <path d="M3 12h18"/>
-      </svg>
-      <span data-ru="English">Русский</span>
-    </a>
-  </header>
-  <main>
-    <div class="intro">
-      <img class="illustration" src="../../assets/uninstall-bulk.svg" width="280" height="138" alt="">
-      <h1><span data-ru="Спасибо, что попробовали">Thanks for trying</span> <span class="product" lang="en">PDF Downloader</span></h1>
-      <p data-ru="Для отзыва достаточно указать причину удаления. Входить в Google не нужно.">Just tell us why you removed the extension. You don’t need to sign in to Google.</p>
-      <p class="note" data-ru="Если возникла проблема, можно указать домен сайта. Оставьте email, если мы можем связаться с вами по поводу отзыва.">If something went wrong, you can include the site’s domain. Leave your email if we may contact you about your feedback.</p>
-    </div>
-    <div class="survey">
-      <div class="direct">
-        <a lang="en" hreflang="en" href="https://docs.google.com/forms/d/e/1FAIpQLSev7UvmveZsq4xfl9psK0uRqZ4ZcK8-T6pJqsJFR_Jxx91RXA/viewform?hl=en" target="_blank" rel="noopener noreferrer">Open in Google Forms</a>
-        <a lang="ru" hreflang="ru" href="https://docs.google.com/forms/d/e/1FAIpQLSeheulFdr6WNirP6W9eXZyX05SiAnzwpLGzrmOvS-AGn9R-dw/viewform?hl=ru" target="_blank" rel="noopener noreferrer">Открыть в Google Формах</a>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand" lang="en" dir="ltr">
+        <img src="../../assets/uninstall-bulk-logo.svg" width="36" height="36" alt="">
+        <span>PDF Downloader</span>
       </div>
-    </div>
-  </main>
-  <footer>
-    <a href="../privacy/" target="_blank" rel="noopener noreferrer" data-ru="Конфиденциальность">Privacy policy</a>
-  </footer>
+      <div class="globe-picker" data-language-picker hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4" ry="9.25"/><path d="M3 12h18"/></svg>
+        <span data-language-current aria-hidden="true">English</span>
+        <select data-language-select aria-label="Language" data-i18n-aria-label="common.language.label">
+          <option value="auto" data-i18n="common.language.auto">Browser default</option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <div class="intro">
+        <img class="illustration" src="../../assets/uninstall-bulk.svg" width="280" height="138" alt="">
+        <h1 data-i18n="bulk.uninstall.thanks">Thanks for trying <span class="product" lang="en" dir="ltr" data-i18n-part="product">PDF Downloader</span></h1>
+        <p data-i18n="bulk.uninstall.lead">It takes a second and helps us fix what didn’t work.</p>
+      </div>
+      <section class="card" data-uninstall hidden>
+        <div data-when="ask sending failed">
+          <h2 tabindex="-1" data-i18n="bulk.uninstall.title">Why did you remove the extension?</h2>
+          <p class="hint" data-i18n="bulk.uninstall.press">Press a reason and it’s sent right away.</p>
+          <div class="reasons">
+            <button type="button" value="nf" aria-pressed="false"><span data-i18n="bulk.uninstall.notFound">It didn’t find the files</span></button>
+            <button type="button" value="ns" aria-pressed="false"><span data-i18n="bulk.uninstall.notSaved">It found them but didn’t download</span></button>
+            <button type="button" value="uc" aria-pressed="false"><span data-i18n="bulk.uninstall.unclear">I couldn’t figure out how to use it</span></button>
+            <button type="button" value="dn" aria-pressed="false"><span data-i18n="bulk.uninstall.finished">I’m done and don’t need it anymore</span></button>
+            <button type="button" value="ft" aria-pressed="false"><span data-i18n="bulk.uninstall.feature">A feature is missing</span></button>
+            <button type="button" value="ot" aria-pressed="false"><span data-i18n="bulk.uninstall.other">Something else</span></button>
+          </div>
+          <p class="problem" role="alert" data-when="failed" data-i18n="bulk.uninstall.failed">It wasn’t sent. Check your connection and press again.</p>
+          <p class="kept" data-i18n="bulk.uninstall.kept">We keep the reason, the language and the week number. No name or email.</p>
+        </div>
+        <div data-when="more sendingMore failedMore done">
+          <div class="saved">
+            <svg class="tick" width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15"/><path d="m9 15.4 4.2 4.1L21.2 11"/></svg>
+            <div>
+              <h2 tabindex="-1" data-i18n="bulk.uninstall.saved">Thanks, your reason is saved</h2>
+              <p class="chosen"><span data-chosen></span> <button type="button" class="change" data-i18n="bulk.uninstall.change">Change</button></p>
+            </div>
+          </div>
+          <form data-when="more sendingMore failedMore" novalidate>
+            <label>
+              <span data-for="nf ns" data-i18n="bulk.uninstall.whichSite">On which site?</span>
+              <span data-for="uc" data-i18n="bulk.uninstall.whatUnclear">What was unclear?</span>
+              <span data-for="ft" data-i18n="bulk.uninstall.whichFeature">Which feature did you need?</span>
+              <span data-for="ot" data-i18n="bulk.uninstall.whatHappened">What happened?</span>
+            </label>
+            <div class="field">
+              <input data-for="nf ns" type="text" inputmode="url" dir="ltr" maxlength="2000" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="library.example.edu">
+              <textarea data-for="uc ft ot" rows="3" maxlength="1000" autocomplete="off"></textarea>
+              <button type="submit" class="send"><span data-when="more failedMore" data-i18n="bulk.uninstall.send">Send</span><span data-when="sendingMore" data-i18n="bulk.uninstall.sending">Sending…</span></button>
+            </div>
+            <p class="problem" role="alert" data-when="failedMore" data-i18n="bulk.uninstall.moreFailed">It wasn’t sent. Your text is still here, try again.</p>
+            <p class="kept" data-for="nf ns" data-i18n="bulk.uninstall.siteNote">Optional. We keep only the site’s name, not the page address.</p>
+            <p class="kept" data-for="uc ft ot" data-i18n="bulk.uninstall.textNote">Optional. Please leave out names, emails and other personal details.</p>
+          </form>
+          <div class="end" tabindex="-1" data-when="done">
+            <p data-for="nf ns" data-i18n="bulk.uninstall.siteSaved">Site saved: <strong dir="ltr" data-saved-site data-i18n-part="site"></strong></p>
+            <p data-for="uc ft ot" data-i18n="bulk.uninstall.textSaved">Your comment is saved too.</p>
+            <p data-for="dn" data-i18n="bulk.uninstall.bye">Glad it helped. If you need it again, it’s in the Chrome Web Store.</p>
+          </div>
+          <div class="talk">
+            <h3 data-i18n="bulk.uninstall.talk">Could you show us how you download files?</h3>
+            <p data-i18n="bulk.uninstall.talkText">15 minutes by video, no preparation. Write to <a href="mailto:support@welcomeplugin.com" lang="en" dir="ltr" data-i18n-part="mail">support@welcomeplugin.com</a></p>
+          </div>
+        </div>
+        <span class="status" role="status"></span>
+      </section>
+      <noscript><p class="card"><a href="mailto:support@welcomeplugin.com">support@welcomeplugin.com</a></p></noscript>
+    </main>
+    <footer>
+      <a href="../privacy/" target="_blank" rel="noopener noreferrer" data-i18n="common.privacy.policy">Privacy Policy</a>
+    </footer>
+  </div>
 </body>
 </html>

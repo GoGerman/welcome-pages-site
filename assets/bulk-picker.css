@@ -1,0 +1,36 @@
+/* A globe and the name of the current language. The native list lies over them and opens on a press. */
+.globe-picker {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-inline-size: 110px;
+  max-inline-size: 100%;
+  min-block-size: 40px;
+  padding: 6px 14px;
+  border: 1px solid #cfe3dc;
+  border-radius: 11px;
+  background: rgb(255 255 255 / 56%);
+  color: #3c5d55;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.globe-picker[hidden] { display: none; }
+.globe-picker svg { flex: none; }
+.globe-picker > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.globe-picker select {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  margin: 0;
+  opacity: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.globe-picker:hover { border-color: #087768; background: #fff; }
+.globe-picker:has(:focus-visible) { outline: 3px solid #086657; outline-offset: 2px; }
