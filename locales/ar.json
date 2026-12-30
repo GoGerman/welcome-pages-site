@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "جارٍ إعادة المحاولة…",
   "bulk.survey.choose": "اختر إجابة أولًا.",
   "bulk.survey.failed": "لم يتم إرسال إجابتك. ما زال اختيارك محدَّدًا.",
-  "bulk.survey.kept": "نحتفظ باختيارك ولغة الصفحة ورقم الأسبوع، من دون اسم أو بريد إلكتروني.",
   "bulk.survey.thanks": "شكرًا على إجابتك!",
   "bulk.uninstall.title": "لماذا أزلت الإضافة؟",
   "bulk.uninstall.thanks": "شكرًا لتجربة {product}",

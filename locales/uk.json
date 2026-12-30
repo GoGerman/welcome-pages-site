@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Повторна спроба…",
   "bulk.survey.choose": "Спершу виберіть один варіант.",
   "bulk.survey.failed": "Відповідь не надіслано. Ваш вибір залишився позначеним.",
-  "bulk.survey.kept": "Збережемо ваш вибір, мову сторінки й номер тижня. Без імені та пошти.",
   "bulk.survey.thanks": "Дякуємо за відповідь!",
   "bulk.uninstall.title": "Чому ви видалили розширення?",
   "bulk.uninstall.thanks": "Дякуємо, що спробували {product}",

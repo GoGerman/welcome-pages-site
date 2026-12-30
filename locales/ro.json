@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Se încearcă din nou…",
   "bulk.survey.choose": "Alegeți mai întâi un răspuns.",
   "bulk.survey.failed": "Răspunsul nu a fost trimis. Alegerea dvs. a rămas selectată.",
-  "bulk.survey.kept": "Păstrăm alegerea dvs., limba paginii și numărul săptămânii. Fără nume sau e‑mail.",
   "bulk.survey.thanks": "Vă mulțumim pentru răspuns!",
   "bulk.uninstall.title": "De ce ați eliminat extensia?",
   "bulk.uninstall.thanks": "Mulțumim că ați încercat {product}",

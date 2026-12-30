@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "در حال تلاش دوباره…",
   "bulk.survey.choose": "اول یک پاسخ را انتخاب کنید.",
   "bulk.survey.failed": "پاسخ شما ارسال نشد. انتخابتان هنوز علامت خورده است.",
-  "bulk.survey.kept": "انتخاب شما، زبان صفحه و شمارهٔ هفته را نگه می‌داریم. بدون نام و ایمیل.",
   "bulk.survey.thanks": "ممنون از پاسختان!",
   "bulk.uninstall.title": "چرا افزونه را حذف کردید؟",
   "bulk.uninstall.thanks": "ممنون که {product} را امتحان کردید",

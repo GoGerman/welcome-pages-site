@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "다시 시도하는 중…",
   "bulk.survey.choose": "먼저 답변을 하나 선택하세요.",
   "bulk.survey.failed": "답변이 전송되지 않았습니다. 선택한 항목은 그대로 있습니다.",
-  "bulk.survey.kept": "선택한 답변, 페이지 언어, 올해 몇 번째 주인지를 저장합니다. 이름이나 이메일은 저장하지 않습니다.",
   "bulk.survey.thanks": "답변해 주셔서 감사합니다!",
   "bulk.uninstall.title": "확장 프로그램을 삭제한 이유는 무엇인가요?",
   "bulk.uninstall.thanks": "{product} 확장 프로그램을 사용해 주셔서 감사합니다",

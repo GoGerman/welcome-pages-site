@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Újrapróbálás…",
   "bulk.survey.choose": "Előbb válasszon egy választ.",
   "bulk.survey.failed": "A választ nem sikerült elküldeni. A választása megmaradt.",
-  "bulk.survey.kept": "A választását, az oldal nyelvét és a hét számát tároljuk. Nevet és e‑mail-címet nem.",
   "bulk.survey.thanks": "Köszönjük a választ!",
   "bulk.uninstall.title": "Miért távolította el a bővítményt?",
   "bulk.uninstall.thanks": "Köszönjük, hogy kipróbálta a {product} bővítményt",

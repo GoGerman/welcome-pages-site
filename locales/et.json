@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Uus katse …",
   "bulk.survey.choose": "Vali kõigepealt vastus.",
   "bulk.survey.failed": "Vastust ei saadetud. Sinu valik on endiselt märgitud.",
-  "bulk.survey.kept": "Salvestame sinu valiku, lehe keele ja nädala numbri. Ei nime ega e‑posti aadressi.",
   "bulk.survey.thanks": "Aitäh vastuse eest!",
   "bulk.uninstall.title": "Miks sa laienduse eemaldasid?",
   "bulk.uninstall.thanks": "Aitäh, et proovisid laiendust {product}",

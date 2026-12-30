@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Đang thử lại…",
   "bulk.survey.choose": "Hãy chọn một câu trả lời trước.",
   "bulk.survey.failed": "Chưa gửi được câu trả lời. Lựa chọn của bạn vẫn được giữ.",
-  "bulk.survey.kept": "Chúng tôi lưu lựa chọn của bạn, ngôn ngữ của trang và số thứ tự của tuần trong năm. Không lưu tên hay email.",
   "bulk.survey.thanks": "Cảm ơn bạn đã trả lời!",
   "bulk.uninstall.title": "Vì sao bạn xóa tiện ích này?",
   "bulk.uninstall.thanks": "Cảm ơn bạn đã dùng thử {product}",

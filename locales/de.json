@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Neuer Versuch…",
   "bulk.survey.choose": "Wählen Sie zuerst eine Antwort aus.",
   "bulk.survey.failed": "Ihre Antwort wurde nicht gesendet. Ihre Auswahl ist noch da.",
-  "bulk.survey.kept": "Wir speichern Ihre Auswahl, die Sprache der Seite und die Kalenderwoche. Keinen Namen, keine E‑Mail-Adresse.",
   "bulk.survey.thanks": "Danke für Ihre Antwort!",
   "bulk.uninstall.title": "Warum haben Sie die Erweiterung entfernt?",
   "bulk.uninstall.thanks": "Danke fürs Ausprobieren von {product}",

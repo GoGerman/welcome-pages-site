@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "फिर से कोशिश हो रही है…",
   "bulk.survey.choose": "पहले एक जवाब चुनें।",
   "bulk.survey.failed": "आपका जवाब नहीं भेजा जा सका। आपकी पसंद अब भी चुनी हुई है।",
-  "bulk.survey.kept": "हम आपकी पसंद, पेज की भाषा और हफ़्ते का नंबर रखते हैं। नाम या ईमेल नहीं।",
   "bulk.survey.thanks": "जवाब के लिए धन्यवाद!",
   "bulk.uninstall.title": "आपने एक्सटेंशन क्यों हटाया?",
   "bulk.uninstall.thanks": "{product} आज़माने के लिए धन्यवाद",

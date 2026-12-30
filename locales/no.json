@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Prøver igjen …",
   "bulk.survey.choose": "Velg et svar først.",
   "bulk.survey.failed": "Svaret ble ikke sendt. Valget ditt er fortsatt merket.",
-  "bulk.survey.kept": "Vi lagrer valget ditt, språket på siden og ukenummeret. Verken navn eller e‑post.",
   "bulk.survey.thanks": "Takk for svaret!",
   "bulk.uninstall.title": "Hvorfor fjernet du utvidelsen?",
   "bulk.uninstall.thanks": "Takk for at du prøvde {product}",

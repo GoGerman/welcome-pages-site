@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "正在重试…",
   "bulk.survey.choose": "请先选择一个答案。",
   "bulk.survey.failed": "答案未发送。你的选择仍然保留。",
-  "bulk.survey.kept": "我们会保存你的选择、页面语言和今年第几周，不保存姓名或邮箱。",
   "bulk.survey.thanks": "感谢你的回答！",
   "bulk.uninstall.title": "你为什么移除了这个扩展程序？",
   "bulk.uninstall.thanks": "感谢试用 {product}",

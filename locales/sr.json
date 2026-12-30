@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Покушавамо поново…",
   "bulk.survey.choose": "Прво изаберите један одговор.",
   "bulk.survey.failed": "Одговор није послат. Ваш избор је и даље означен.",
-  "bulk.survey.kept": "Чувамо ваш избор, језик странице и број недеље. Без имена и имејла.",
   "bulk.survey.thanks": "Хвала на одговору!",
   "bulk.uninstall.title": "Зашто сте уклонили додатак?",
   "bulk.uninstall.thanks": "Хвала што сте испробали {product}",

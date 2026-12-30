@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Yeniden deneniyor…",
   "bulk.survey.choose": "Önce bir yanıt seçin.",
   "bulk.survey.failed": "Yanıtınız gönderilemedi. Seçiminiz hâlâ işaretli.",
-  "bulk.survey.kept": "Seçiminizi, sayfanın dilini ve hafta numarasını saklarız. Ad veya e‑posta yok.",
   "bulk.survey.thanks": "Yanıtınız için teşekkürler!",
   "bulk.uninstall.title": "Uzantıyı neden kaldırdınız?",
   "bulk.uninstall.thanks": "{product} uzantısını denediğiniz için teşekkürler",

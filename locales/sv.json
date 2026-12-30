@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Försöker igen …",
   "bulk.survey.choose": "Välj ett svar först.",
   "bulk.survey.failed": "Svaret skickades inte. Ditt val är kvar.",
-  "bulk.survey.kept": "Vi sparar ditt val, sidans språk och veckonumret. Inget namn och ingen e‑post.",
   "bulk.survey.thanks": "Tack för ditt svar!",
   "bulk.uninstall.title": "Varför tog du bort tillägget?",
   "bulk.uninstall.thanks": "Tack för att du provade {product}",

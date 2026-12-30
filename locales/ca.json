@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "S’està tornant a provar…",
   "bulk.survey.choose": "Primer tria una resposta.",
   "bulk.survey.failed": "La resposta no s’ha enviat. La teva opció continua marcada.",
-  "bulk.survey.kept": "Desem la teva opció, l’idioma de la pàgina i el número de la setmana. Ni nom ni correu.",
   "bulk.survey.thanks": "Gràcies per la resposta!",
   "bulk.uninstall.title": "Per què has suprimit l’extensió?",
   "bulk.uninstall.thanks": "Gràcies per provar {product}",

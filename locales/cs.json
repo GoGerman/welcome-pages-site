@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Zkoušíme to znovu…",
   "bulk.survey.choose": "Nejdřív vyberte jednu odpověď.",
   "bulk.survey.failed": "Odpověď se neodeslala. Vaše volba zůstala označená.",
-  "bulk.survey.kept": "Uložíme vaši volbu, jazyk stránky a číslo týdne. Bez jména a e‑mailu.",
   "bulk.survey.thanks": "Děkujeme za odpověď!",
   "bulk.uninstall.title": "Proč jste rozšíření odstranili?",
   "bulk.uninstall.thanks": "Děkujeme, že jste vyzkoušeli {product}",

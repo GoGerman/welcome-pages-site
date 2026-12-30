@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Nieuwe poging…",
   "bulk.survey.choose": "Kies eerst een antwoord.",
   "bulk.survey.failed": "Je antwoord is niet verzonden. Je keuze staat er nog.",
-  "bulk.survey.kept": "We bewaren je keuze, de taal van de pagina en het weeknummer. Geen naam of e‑mailadres.",
   "bulk.survey.thanks": "Bedankt voor je antwoord!",
   "bulk.uninstall.title": "Waarom heb je de extensie verwijderd?",
   "bulk.uninstall.thanks": "Bedankt voor het proberen van {product}",

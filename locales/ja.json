@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "再試行しています…",
   "bulk.survey.choose": "先に回答を 1 つ選んでください。",
   "bulk.survey.failed": "回答を送信できませんでした。選択した内容は残っています。",
-  "bulk.survey.kept": "選択した回答、ページの言語、週番号を保存します。名前やメールアドレスは保存しません。",
   "bulk.survey.thanks": "ご回答ありがとうございます",
   "bulk.uninstall.title": "拡張機能を削除した理由を教えてください",
   "bulk.uninstall.thanks": "{product} お試しいただき、ありがとうございます",

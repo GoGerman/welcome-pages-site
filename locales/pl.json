@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Ponowna próba…",
   "bulk.survey.choose": "Najpierw wybierz jedną odpowiedź.",
   "bulk.survey.failed": "Odpowiedź nie została wysłana. Twój wybór jest nadal zaznaczony.",
-  "bulk.survey.kept": "Zapisujemy twój wybór, język strony i numer tygodnia. Bez imienia i adresu e‑mail.",
   "bulk.survey.thanks": "Dziękujemy za odpowiedź!",
   "bulk.uninstall.title": "Jaki był powód usunięcia rozszerzenia?",
   "bulk.uninstall.thanks": "Dziękujemy za wypróbowanie rozszerzenia {product}",

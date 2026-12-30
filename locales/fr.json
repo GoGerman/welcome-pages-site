@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Nouvel essai…",
   "bulk.survey.choose": "Choisissez d’abord une réponse.",
   "bulk.survey.failed": "Votre réponse n’a pas été envoyée. Votre choix est toujours sélectionné.",
-  "bulk.survey.kept": "Nous conservons votre choix, la langue de la page et le numéro de la semaine. Ni nom ni e‑mail.",
   "bulk.survey.thanks": "Merci pour votre réponse !",
   "bulk.uninstall.title": "Pourquoi avez-vous supprimé l’extension ?",
   "bulk.uninstall.thanks": "Merci d’avoir essayé {product}",

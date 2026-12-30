@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "מנסים שוב…",
   "bulk.survey.choose": "קודם בחרו תשובה אחת.",
   "bulk.survey.failed": "התשובה לא נשלחה. הבחירה שלכם עדיין מסומנת.",
-  "bulk.survey.kept": "נשמור את הבחירה שלכם, את שפת הדף ואת מספר השבוע. בלי שם ובלי אימייל.",
   "bulk.survey.thanks": "תודה על התשובה!",
   "bulk.uninstall.title": "למה הסרתם את התוסף?",
   "bulk.uninstall.thanks": "תודה שניסיתם את {product}",

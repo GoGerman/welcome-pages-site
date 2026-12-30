@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Yritetään uudelleen…",
   "bulk.survey.choose": "Valitse ensin yksi vastaus.",
   "bulk.survey.failed": "Vastausta ei lähetetty. Valintasi on yhä tallella.",
-  "bulk.survey.kept": "Tallennamme valintasi, sivun kielen ja viikkonumeron. Emme tallenna nimeä tai sähköpostiosoitetta.",
   "bulk.survey.thanks": "Kiitos vastauksesta!",
   "bulk.uninstall.title": "Miksi poistit laajennuksen?",
   "bulk.uninstall.thanks": "Kiitos, että kokeilit laajennusta {product}",

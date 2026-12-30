@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "正在重試…",
   "bulk.survey.choose": "請先選擇一個答案。",
   "bulk.survey.failed": "答案未傳送。你的選擇仍然保留。",
-  "bulk.survey.kept": "我們會儲存你的選擇、頁面語言和今年第幾週，不儲存姓名或電子郵件。",
   "bulk.survey.thanks": "感謝你的回答！",
   "bulk.uninstall.title": "你為什麼移除這個擴充功能？",
   "bulk.uninstall.thanks": "感謝試用 {product}",

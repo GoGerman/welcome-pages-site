@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "እንደገና በመሞከር ላይ…",
   "bulk.survey.choose": "በመጀመሪያ አንድ መልስ ይምረጡ።",
   "bulk.survey.failed": "መልስዎ አልተላከም። ምርጫዎ አሁንም እንደተመረጠ ነው።",
-  "bulk.survey.kept": "ምርጫዎን፣ የገጹን ቋንቋና የሳምንቱን ቁጥር እናስቀምጣለን። ስም ወይም ኢሜይል አናስቀምጥም።",
   "bulk.survey.thanks": "ስለ መልስዎ እናመሰግናለን!",
   "bulk.uninstall.title": "ቅጥያውን ለምን አስወገዱት?",
   "bulk.uninstall.thanks": "{product} ቅጥያን ስለሞከሩ እናመሰግናለን",

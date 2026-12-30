@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Mēģina vēlreiz…",
   "bulk.survey.choose": "Vispirms izvēlieties vienu atbildi.",
   "bulk.survey.failed": "Atbilde netika nosūtīta. Jūsu izvēle joprojām ir atzīmēta.",
-  "bulk.survey.kept": "Saglabāsim jūsu izvēli, lapas valodu un nedēļas numuru. Bez vārda un e‑pasta.",
   "bulk.survey.thanks": "Paldies par atbildi!",
   "bulk.uninstall.title": "Kāpēc noņēmāt paplašinājumu?",
   "bulk.uninstall.thanks": "Paldies, ka izmēģinājāt {product}",

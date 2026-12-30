@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Повторяем…",
   "bulk.survey.choose": "Сначала выберите один вариант.",
   "bulk.survey.failed": "Ответ не отправился. Ваш вариант остался отмеченным.",
-  "bulk.survey.kept": "Сохраним ваш вариант, язык страницы и номер недели. Без имени и почты.",
   "bulk.survey.thanks": "Спасибо за ответ!",
   "bulk.uninstall.title": "Почему вы удалили расширение?",
   "bulk.uninstall.thanks": "Спасибо, что попробовали {product}",

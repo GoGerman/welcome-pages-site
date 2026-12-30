@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Bandoma dar kartą…",
   "bulk.survey.choose": "Pirmiausia pasirinkite vieną atsakymą.",
   "bulk.survey.failed": "Atsakymas neišsiųstas. Jūsų pasirinkimas tebėra pažymėtas.",
-  "bulk.survey.kept": "Išsaugosime jūsų pasirinkimą, puslapio kalbą ir savaitės numerį. Be vardo ir el. pašto.",
   "bulk.survey.thanks": "Ačiū už atsakymą!",
   "bulk.uninstall.title": "Kodėl pašalinote plėtinį?",
   "bulk.uninstall.thanks": "Ačiū, kad išbandėte {product}",

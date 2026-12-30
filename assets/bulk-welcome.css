@@ -120,7 +120,11 @@
 @keyframes toolbar-nudge { 45% { transform: translateY(12%); } }
 @keyframes toolbar-glow { 45% { box-shadow: 0 0 0 calc(1.5 * var(--u)) #b5e5d2; } }
 
-.survey { padding-block: 26px 36px; border-block-start: 1px solid var(--line); transition: min-height .25s ease; }
+/* The steps of the guide start close under the question. */
+.bulk-guide .usage-mode { padding-block: 18px 32px; }
+.bulk-guide .steps { margin-block-start: 26px; }
+
+.survey { padding-block: 26px 28px; border-block-start: 1px solid var(--line); transition: min-height .25s ease; }
 .survey[hidden], .survey [hidden] { display: none; }
 /* The title, the answers and the button share one axis. */
 .survey-ask { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; text-align: center; }
@@ -191,7 +195,6 @@
 .survey-send[aria-disabled="true"] { background: color-mix(in srgb, var(--primary) 62%, #fff); cursor: default; }
 .survey-nudge, .survey-error { margin-block-start: 14px; font-size: .95rem; font-weight: 600; }
 .survey-error { color: #96301f; }
-.survey-kept { margin-block-start: 12px; color: var(--muted); font-size: .85rem; text-wrap: balance; }
 .survey-thanks { font-size: 1.15rem; font-weight: 650; text-align: center; transition: margin-top .25s ease; }
 .survey-thanks:focus { outline: none; }
 

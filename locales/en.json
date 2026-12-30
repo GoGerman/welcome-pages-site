@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Trying again…",
   "bulk.survey.choose": "Choose one answer first.",
   "bulk.survey.failed": "Your answer wasn’t sent. Your choice is still selected.",
-  "bulk.survey.kept": "We keep your choice, the page language and the week number. No name or email.",
   "bulk.survey.thanks": "Thanks for your answer!",
   "bulk.uninstall.title": "Why did you remove the extension?",
   "bulk.uninstall.thanks": "Thanks for trying {product}",

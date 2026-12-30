@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "กำลังลองอีกครั้ง…",
   "bulk.survey.choose": "เลือกคำตอบก่อน",
   "bulk.survey.failed": "ส่งคำตอบไม่สำเร็จ ตัวเลือกของคุณยังอยู่",
-  "bulk.survey.kept": "เราเก็บตัวเลือกของคุณ ภาษาของหน้า และเลขสัปดาห์ ไม่เก็บชื่อหรืออีเมล",
   "bulk.survey.thanks": "ขอบคุณสำหรับคำตอบ",
   "bulk.uninstall.title": "ทำไมคุณถึงนำส่วนขยายออก",
   "bulk.uninstall.thanks": "ขอบคุณที่ลองใช้ {product}",

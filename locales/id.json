@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Mencoba lagi…",
   "bulk.survey.choose": "Pilih satu jawaban dulu.",
   "bulk.survey.failed": "Jawaban Anda tidak terkirim. Pilihan Anda masih ditandai.",
-  "bulk.survey.kept": "Kami menyimpan pilihan Anda, bahasa halaman, dan nomor minggu. Tanpa nama atau email.",
   "bulk.survey.thanks": "Terima kasih atas jawaban Anda!",
   "bulk.uninstall.title": "Mengapa Anda menghapus ekstensi ini?",
   "bulk.uninstall.thanks": "Terima kasih telah mencoba {product}",

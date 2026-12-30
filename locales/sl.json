@@ -133,7 +133,6 @@
   "bulk.survey.retrying": "Poskušamo znova …",
   "bulk.survey.choose": "Najprej izberite en odgovor.",
   "bulk.survey.failed": "Odgovor ni bil poslan. Vaša izbira je še vedno označena.",
-  "bulk.survey.kept": "Shranjujemo vašo izbiro, jezik strani in številko tedna. Brez imena in e‑pošte.",
   "bulk.survey.thanks": "Hvala za odgovor!",
   "bulk.uninstall.title": "Zakaj ste odstranili razširitev?",
   "bulk.uninstall.thanks": "Hvala, da ste preizkusili {product}",
