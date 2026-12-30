@@ -1,4 +1,4 @@
-// The optional question at the end of the PDF Downloader guide. No free text, no address of the page,
+// The optional question of the PDF Downloader guide, right under its first block. No free text, no address of the page,
 // no ID of the extension. The answer goes to the owner's own table, see feedback.js.
 import {startRecord} from './feedback.js';
 
@@ -70,7 +70,7 @@ function start() {
     document.removeEventListener('visibilitychange', watch);
   }
 
-  // When the icon gets pinned, the guide changes by itself and four steps appear above the question.
+  // When the icon gets pinned, the guide changes by itself and the first block, above the question, gets shorter.
   // Whoever is answering at that moment keeps the question in place. Nobody else is scrolled.
   let place = 0;
   function notePlace() {

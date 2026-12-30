@@ -10,6 +10,9 @@
 .bulk-guide .store-link { margin-block-start: 16px; }
 .bulk-guide .first-visual .mode-switch { margin-block-start: 16px; font-size: .9rem; }
 
+/* #pin and #usage only choose the view: the page stays at its top, though the question now stands above the steps. */
+.bulk-guide :is(#pin, #usage) { scroll-margin-top: 9999px; }
+
 /* Tightened letters break the joins of these scripts or make them look torn. */
 .bulk-guide:is(:lang(am), :lang(ar), :lang(bn), :lang(fa), :lang(gu), :lang(he), :lang(hi), :lang(ja), :lang(kn), :lang(ko), :lang(ml), :lang(mr), :lang(ta), :lang(te), :lang(th), :lang(zh)) :is(h1, h2) { letter-spacing: normal; }
 .bulk-guide:is(:lang(am), :lang(ar), :lang(bn), :lang(fa), :lang(gu), :lang(he), :lang(hi), :lang(ja), :lang(kn), :lang(ko), :lang(ml), :lang(mr), :lang(ta), :lang(te), :lang(th), :lang(zh)) h1 { line-height: 1.3; }
